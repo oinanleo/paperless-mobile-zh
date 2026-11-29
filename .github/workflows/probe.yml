@@ -1,0 +1,35 @@
+name: 探针
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 拉上游并应用
+        run: |
+          git clone --depth 1 -b development https://github.com/astubenbord/paperless-mobile.git up
+          cp intl_zh.arb up/lib/l10n/intl_zh.arb
+          python3 zh_patch.py up | tail -5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.41.0
+          channel: stable
+          cache: true
+      - name: 生成并检查
+        working-directory: up
+        run: |
+          flutter pub get > /dev/null 2>&1
+          flutter gen-l10n 2>&1 | tail -20
+          echo "=== 生成的文件 ==="
+          ls lib/generated/l10n/ | head -40
+          echo "=== supportedLocales ==="
+          sed -n '/static const List<Locale> supportedLocales/,/];/p' lib/generated/l10n/app_localizations.dart
+          echo "=== zh 有没有被 import/注册 ==="
+          grep -c "app_localizations_zh" lib/generated/l10n/app_localizations.dart
+          echo "=== zh 文件前 40 行 ==="
+          sed -n '1,40p' lib/generated/l10n/app_localizations_zh.dart 2>&1
+          echo "=== main.dart locale 赋值 ==="
+          grep -n "const Locale('zh')\|_stringToLocale" lib/main.dart | head
