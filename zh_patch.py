@@ -75,6 +75,22 @@ FILE_PATCHES = [
         "final deviceLocale = _stringToLocale(Platform.localeName);",
         "final deviceLocale = const Locale('zh');",
     ),
+    (
+        "lib/main.dart",
+        "final locale = _stringToLocale(settings.preferredLocaleSubtag);",
+        "final locale = const Locale('zh');",
+    ),
+    (
+        "lib/features/settings/view/widgets/language_selection_setting.dart",
+        "    'nl': LanguageOption('Nederlands', false),\n  };",
+        "    'nl': LanguageOption('Nederlands', false),\n"
+        "    'zh': LanguageOption('中文（简体）', true),\n  };",
+    ),
+    (
+        "lib/features/settings/view/widgets/language_selection_setting.dart",
+        "_languageOptions[settings.preferredLocaleSubtag]!.name",
+        "_languageOptions[settings.preferredLocaleSubtag]?.name ?? '中文（简体）'",
+    ),
 ]
 
 
