@@ -81,6 +81,11 @@ FILE_PATCHES = [
         "final locale = const Locale('zh');",
     ),
     (
+        "lib/main.dart",
+        "              supportedLocales: const [\n                Locale('en'),",
+        "              supportedLocales: const [\n                Locale('zh'),\n                Locale('en'),",
+    ),
+    (
         "lib/features/settings/view/widgets/language_selection_setting.dart",
         "    'nl': LanguageOption('Nederlands', false),\n  };",
         "    'nl': LanguageOption('Nederlands', false),\n"
