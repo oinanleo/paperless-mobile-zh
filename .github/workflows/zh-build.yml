@@ -25,11 +25,12 @@ jobs:
           SHA=$(git rev-parse --short HEAD)
           DATE=$(git log -1 --format=%cd --date=short)
           VER=$(grep -m1 '^version:' pubspec.yaml | awk '{print $2}')
+          LOC_HASH=$(cat intl_zh.arb zh_patch.py | sha256sum | cut -c1-6)
           {
             echo "UP_SHA=$SHA"
             echo "UP_DATE=$DATE"
             echo "UP_VER=$VER"
-            echo "TAG=zh-$DATE-$SHA"
+            echo "TAG=zh-$DATE-$SHA-$LOC_HASH"
           } >> "$GITHUB_ENV"
           echo "上游 $UP_VER @ $SHA ($DATE)"
 
