@@ -25,7 +25,7 @@ jobs:
           SHA=$(git rev-parse --short HEAD)
           DATE=$(git log -1 --format=%cd --date=short)
           VER=$(grep -m1 '^version:' pubspec.yaml | awk '{print $2}')
-          LOC_HASH=$(cat intl_zh.arb zh_patch.py | sha256sum | cut -c1-6)
+          LOC_HASH=$(cat "$GITHUB_WORKSPACE/intl_zh.arb" "$GITHUB_WORKSPACE/zh_patch.py" | sha256sum | cut -c1-6)
           {
             echo "UP_SHA=$SHA"
             echo "UP_DATE=$DATE"
