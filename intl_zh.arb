@@ -1,0 +1,1298 @@
+{
+  "aboutThisApp": "关于本应用",
+  "@aboutThisApp": {
+    "description": "Label for about this app tile displayed in the drawer"
+  },
+  "absolute": "绝对",
+  "@absolute": {},
+  "account": "账户",
+  "@account": {},
+  "accounts": "账户",
+  "@accounts": {
+    "description": "Title of the account management dialog"
+  },
+  "aClientCertificateWasExpectedButNotSent": "服务器要求客户端证书但没有收到。请提供有效的客户端证书。",
+  "@aClientCertificateWasExpectedButNotSent": {},
+  "add": "添加",
+  "addAccount": "添加账户",
+  "@addAccount": {
+    "description": "Label of add account action"
+  },
+  "addAdditionalHeadersHint": "你可以添加随每个 API 请求一起发送的 HTTP 头，适用于自定义认证方式、VPN 或其他场景。",
+  "addAnotherAccount": "添加其他账户",
+  "@addAnotherAccount": {},
+  "addCorrespondent": "新建通信方",
+  "@addCorrespondent": {
+    "description": "Title when adding a new correspondent"
+  },
+  "addCustomField": "新建自定义字段",
+  "@addCustomField": {},
+  "addCustomFieldToDocument": "添加自定义字段",
+  "addDocumentType": "新建文档类型",
+  "@addDocumentType": {
+    "description": "Title when adding a new document type"
+  },
+  "addedAt": "添加时间",
+  "@addedAt": {},
+  "additionalHeaders": "附加 HTTP 头",
+  "addNewCorrespondent": "添加新通信方",
+  "@addNewCorrespondent": {},
+  "addNewCustomField": "添加新的自定义字段",
+  "@addNewCustomField": {},
+  "addNewDocumentType": "添加新文档类型",
+  "@addNewDocumentType": {},
+  "addNewStoragePath": "添加新存储路径",
+  "@addNewStoragePath": {},
+  "addNewTag": "添加新标签",
+  "@addNewTag": {},
+  "addNote": "添加备注",
+  "addStoragePath": "新建存储路径",
+  "@addStoragePath": {
+    "description": "Title when adding a new storage path"
+  },
+  "addTag": "新建标签",
+  "@addTag": {
+    "description": "Title when adding a new tag"
+  },
+  "advanced": "高级",
+  "@advanced": {},
+  "advancedSettings": "高级设置",
+  "@advancedSettings": {},
+  "after": "晚于",
+  "@after": {},
+  "all": "全部",
+  "@all": {},
+  "allScansWillBeMerged": "所有扫描页会合并成一个 PDF 文件。",
+  "allSeen": "全部已读",
+  "@allSeen": {},
+  "allTags": "全部",
+  "@allTags": {
+    "description": "Label shown when a document has to be assigned to all selected tags"
+  },
+  "alwaysAsk": "总是询问",
+  "@alwaysAsk": {
+    "description": "Option to choose when the app should always ask the user which filetype to use"
+  },
+  "amount": "数量",
+  "@amount": {},
+  "anErrorOccurredRemovingTheScans": "删除扫描件时出错。",
+  "@anErrorOccurredRemovingTheScans": {},
+  "anErrorOccurredWhileTryingToAutocompleteYourQuery": "自动补全查询时出错。",
+  "@anErrorOccurredWhileTryingToAutocompleteYourQuery": {},
+  "anInternetConnectionCouldNotBeEstablished": "无法建立网络连接。",
+  "@anInternetConnectionCouldNotBeEstablished": {},
+  "anUnknownErrorOccurred": "发生了未知错误。",
+  "@anUnknownErrorOccurred": {},
+  "any": "任意",
+  "@any": {},
+  "anyAssigned": "任意已分配",
+  "@anyAssigned": {},
+  "anyTag": "任意",
+  "@anyTag": {
+    "description": "Label shown when any tag should be filtered"
+  },
+  "apiKey": "API 密钥",
+  "@apiKey": {},
+  "apiKeyMustNotBeEmpty": "API 密钥不能为空。",
+  "@apiKeyMustNotBeEmpty": {},
+  "appearance": "外观",
+  "@appearance": {},
+  "applicationSettings": "应用",
+  "@applicationSettings": {},
+  "appLogs": "应用日志 {date}",
+  "apply": "应用",
+  "@apply": {},
+  "archivedPdf": "归档版（PDF）",
+  "@archivedPdf": {
+    "description": "Option to chose when downloading a document"
+  },
+  "archiveSerialNumber": "存档编号",
+  "@archiveSerialNumber": {},
+  "archiveSerialNumberUpdated": "存档编号已更新。",
+  "@archiveSerialNumberUpdated": {
+    "description": "Message shown when the ASN has been updated."
+  },
+  "areYouSureYouWantToContinue": "确定要继续吗？",
+  "areYouSureYouWantToDeleteTheFollowingDocuments": "{count, plural, one{确定要删除下面这个文档吗？} other{确定要删除下面这些 {count} 个文档吗？}}",
+  "@areYouSureYouWantToDeleteTheFollowingDocuments": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "areYouSureYouWantToMarkAllDocumentsAsSeen": "确定把所有文档都标记为已读吗？这会执行批量编辑，移除文档上的所有收件箱标签，且不可撤销。确定要继续吗？",
+  "@areYouSureYouWantToMarkAllDocumentsAsSeen": {},
+  "ascending": "升序",
+  "@ascending": {},
+  "asn": "存档编号",
+  "@asn": {},
+  "assignAsn": "分配存档编号",
+  "@assignAsn": {},
+  "authenticateOnAppStart": "启动应用时验证身份",
+  "@authenticateOnAppStart": {
+    "description": "Description of the biometric authentication settings tile"
+  },
+  "authenticateToToggleBiometricAuthentication": "{mode, select, enable{验证身份以开启生物识别解锁} disable{验证身份以关闭生物识别解锁} other{}}",
+  "@authenticateToToggleBiometricAuthentication": {
+    "placeholders": {
+      "mode": {}
+    }
+  },
+  "authenticatingDots": "正在验证…",
+  "@authenticatingDots": {
+    "description": "Message shown when the app is authenticating the user"
+  },
+  "authenticationFailedPleaseTryAgain": "验证失败，请重试。",
+  "@authenticationFailedPleaseTryAgain": {},
+  "auto": "自动",
+  "@auto": {},
+  "autoCapture": "自动拍摄",
+  "@autoCapture": {
+    "description": "label displayed for the auto-capture option in the document scanner settings"
+  },
+  "autoCaptureDescription": "画面稳定后自动拍照。",
+  "autoCaptureDisabled": "自动拍摄已关闭",
+  "autoCaptureDisabledDescription": "需要先开启实时检测。",
+  "autoCaptureModeEnabled": "自动拍摄已开启",
+  "autoCaptureReEnableDescription": "实时检测恢复后会自动继续。",
+  "backToLogin": "返回登录",
+  "before": "早于",
+  "@before": {},
+  "behavior": "行为",
+  "@behavior": {
+    "description": "Title of the settings concerning app beahvior"
+  },
+  "biometricAuthentication": "生物识别",
+  "@biometricAuthentication": {},
+  "biometricAuthenticationFailed": "生物识别验证失败。",
+  "@biometricAuthenticationFailed": {},
+  "biometricAuthenticationNotSupported": "这台设备不支持生物识别。",
+  "@biometricAuthenticationNotSupported": {},
+  "bulkEditCorrespondentAssignMessage": "{count, plural, one{此操作会把通信方 {correspondent} 分配给所选文档。} other{此操作会把通信方 {correspondent} 分配给所选的 {count} 个文档。}}",
+  "bulkEditCorrespondentRemoveMessage": "{count, plural, one{此操作会移除所选文档的通信方。} other{此操作会移除所选 {count} 个文档的通信方。}}",
+  "bulkEditDocumentTypeAssignMessage": "{count, plural, one{此操作会把文档类型 {docType} 分配给所选文档。} other{此操作会把文档类型 {docType} 分配给所选的 {count} 个文档。}}",
+  "bulkEditDocumentTypeRemoveMessage": "{count, plural, one{此操作会移除所选文档的文档类型。} other{此操作会移除所选 {count} 个文档的文档类型。}}",
+  "bulkEditStoragePathAssignMessage": "{count, plural, one{此操作会把存储路径 {path} 分配给所选文档。} other{此操作会把存储路径 {path} 分配给所选的 {count} 个文档。}}",
+  "bulkEditStoragePathRemoveMessage": "{count, plural, one{此操作会移除所选文档的存储路径。} other{此操作会移除所选 {count} 个文档的存储路径。}}",
+  "bulkEditTagsAddMessage": "{count, plural, one{此操作会给所选文档添加标签 {tags}。} other{此操作会给所选的 {count} 个文档添加标签 {tags}。}}",
+  "@bulkEditTagsAddMessage": {
+    "description": "Message of the confirmation dialog when bulk adding tags."
+  },
+  "bulkEditTagsModifyMessage": "{count, plural, one{此操作会给所选文档添加标签 {addTags}，并移除标签 {removeTags}。} other{此操作会给所选的 {count} 个文档添加标签 {addTags}，并移除标签 {removeTags}。}}",
+  "@bulkEditTagsModifyMessage": {
+    "description": "Message of the confirmation dialog when both adding and removing tags."
+  },
+  "bulkEditTagsRemoveMessage": "{count, plural, one{此操作会移除所选文档的标签 {tags}。} other{此操作会移除所选 {count} 个文档的标签 {tags}。}}",
+  "@bulkEditTagsRemoveMessage": {
+    "description": "Message of the confirmation dialog when bulk removing tags."
+  },
+  "calculatingDots": "正在计算…",
+  "@calculatingDots": {
+    "description": "Text shown when the byte size is still being calculated"
+  },
+  "cancel": "取消",
+  "@cancel": {},
+  "caseIrrelevant": "不区分大小写",
+  "@caseIrrelevant": {},
+  "changelog": "更新日志",
+  "chooseFiletype": "选择文件类型",
+  "@chooseFiletype": {},
+  "classicColorScheme": "经典",
+  "@classicColorScheme": {},
+  "clearAll": "全部清除",
+  "@clearAll": {},
+  "clearCache": "清除缓存",
+  "@clearCache": {
+    "description": "Title of the clear cache setting"
+  },
+  "clearLogs": "清除 {date} 起的日志",
+  "clientcertificate": "客户端证书",
+  "@clientcertificate": {},
+  "close": "关闭",
+  "@close": {},
+  "collapseScanSettingsTooltip": "收起扫描辅助",
+  "color": "颜色",
+  "@color": {},
+  "colors": "颜色",
+  "@colors": {},
+  "colorSchemeHint": "可以选经典配色（源自 Paperless 传统的那种绿），也可以用跟随系统主题的动态配色。",
+  "@colorSchemeHint": {},
+  "colorSchemeNotSupportedWarning": "动态主题只在 Android 12 及以上支持。具体效果取决于系统实现，选了「动态」也可能看不出变化。",
+  "@colorSchemeNotSupportedWarning": {},
+  "configureAdditionalHttpHeaders": "配置随每次请求发送的附加 HTTP 头",
+  "configureMutualTLSAuthentication": "配置双向 TLS 认证",
+  "@configureMutualTLSAuthentication": {},
+  "confirm": "确认",
+  "confirmAction": "确认操作",
+  "@confirmAction": {
+    "description": "Typically used as a title to confirm a previously selected action"
+  },
+  "confirmDeletion": "确认删除",
+  "@confirmDeletion": {},
+  "connect": "连接",
+  "@connect": {},
+  "connectionSuccessfulylEstablished": "连接已建立。",
+  "@connectionSuccessfulylEstablished": {},
+  "connectionTimedOut": "连接超时。",
+  "@connectionTimedOut": {},
+  "connectToPaperless": "连接到 Paperless",
+  "@connectToPaperless": {},
+  "content": "内容",
+  "@content": {
+    "description": "Label shown in the tabbar on details page"
+  },
+  "continueAnyway": "仍然继续",
+  "continueLabel": "继续",
+  "@continueLabel": {},
+  "convertSinglePageScanToPdf": "上传前总是把单页扫描件转成 PDF",
+  "@convertSinglePageScanToPdf": {
+    "description": "description of the upload scans as pdf setting"
+  },
+  "copyToClipboard": "复制到剪贴板",
+  "correspondent": "通信方",
+  "@correspondent": {},
+  "correspondents": "通信方",
+  "@correspondents": {},
+  "couldNotAccessReceivedFile": "读不到接收到的文件，请先打开应用再分享。",
+  "@couldNotAccessReceivedFile": {},
+  "couldNotAcknowledgeTasks": "无法确认任务。",
+  "@couldNotAcknowledgeTasks": {},
+  "couldNotAssignArchiveSerialNumber": "无法分配存档编号。",
+  "@couldNotAssignArchiveSerialNumber": {},
+  "couldNotBulkEditDocuments": "无法批量编辑文档，请重试。",
+  "@couldNotBulkEditDocuments": {},
+  "couldNotCreateCorrespondent": "无法创建通信方，请重试。",
+  "@couldNotCreateCorrespondent": {},
+  "couldNotCreateCustomField": "无法创建自定义字段，请重试。",
+  "couldNotCreateDocument": "无法创建文档，请重试。",
+  "@couldNotCreateDocument": {},
+  "couldNotCreateNote": "无法创建备注，请重试。",
+  "couldNotCreateSavedView": "无法创建已保存视图，请重试。",
+  "@couldNotCreateSavedView": {},
+  "couldNotCreateStoragePath": "无法创建存储路径，请重试。",
+  "@couldNotCreateStoragePath": {},
+  "couldNotCreateTag": "无法创建标签，请重试。",
+  "@couldNotCreateTag": {},
+  "couldNotCreateUser": "无法创建用户，请重试。",
+  "couldNotDeleteCorrespondent": "无法删除通信方，请重试。",
+  "@couldNotDeleteCorrespondent": {
+    "description": "Message shown in snackbar when a correspondent could not be deleted."
+  },
+  "couldNotDeleteCustomField": "无法删除自定义字段，请重试。",
+  "couldNotDeleteDocument": "无法删除文档，请重试。",
+  "@couldNotDeleteDocument": {},
+  "couldNotDeleteDocumentType": "无法删除文档类型，请重试。",
+  "@couldNotDeleteDocumentType": {
+    "description": "Message shown when a document type could not be deleted"
+  },
+  "couldNotDeleteNote": "无法删除备注，请重试。",
+  "couldNotDeleteSavedView": "无法删除已保存视图，请重试",
+  "@couldNotDeleteSavedView": {},
+  "couldNotDeleteStoragePath": "无法删除存储路径，请重试。",
+  "@couldNotDeleteStoragePath": {
+    "description": "Message shown when a storage path could not be deleted"
+  },
+  "couldNotDeleteTag": "无法删除标签，请重试。",
+  "@couldNotDeleteTag": {
+    "description": "Message shown when a tag could not be deleted"
+  },
+  "couldNotDeleteUser": "无法删除用户，请重试。",
+  "couldNotDownloadDocuments": "无法下载文档，请重试。",
+  "couldNotEstablishConnectionToTheServer": "无法连接到服务器。",
+  "@couldNotEstablishConnectionToTheServer": {},
+  "couldNotLoadCorrespondents": "无法加载通信方。",
+  "@couldNotLoadCorrespondents": {},
+  "couldNotLoadCustomField": "无法加载自定义字段。",
+  "couldNotLoadDocumentPreview": "无法加载文档预览。",
+  "@couldNotLoadDocumentPreview": {},
+  "couldNotLoadDocuments": "无法加载文档，请重试。",
+  "@couldNotLoadDocuments": {},
+  "couldNotLoadDocumentTypes": "无法加载文档类型，请重试。",
+  "@couldNotLoadDocumentTypes": {},
+  "couldNotLoadLogfileFrom": "无法加载 {date} 的日志文件。",
+  "couldNotLoadPermissions": "无法加载权限。",
+  "couldNotLoadSavedViews": "无法加载已保存视图。",
+  "@couldNotLoadSavedViews": {},
+  "couldNotLoadServerInformation": "无法加载服务器信息。",
+  "@couldNotLoadServerInformation": {
+    "description": "Message shown when the server information could not be loaded"
+  },
+  "couldNotLoadSimilarDocuments": "无法加载相似文档。",
+  "@couldNotLoadSimilarDocuments": {},
+  "couldNotLoadStatistics": "无法加载服务器统计。",
+  "@couldNotLoadStatistics": {
+    "description": "Message shown when the server statistics could not be loaded"
+  },
+  "couldNotLoadStoragePaths": "无法加载存储路径。",
+  "@couldNotLoadStoragePaths": {},
+  "couldNotLoadSuggestions": "无法加载建议。",
+  "@couldNotLoadSuggestions": {},
+  "couldNotLoadTags": "无法加载标签。",
+  "@couldNotLoadTags": {},
+  "couldNotLoadTasks": "无法加载任务。",
+  "@couldNotLoadTasks": {
+    "description": "Message shown when the tasks (e.g. document consumed) could not be loaded"
+  },
+  "couldNotLoadUISettings": "无法加载界面设置。",
+  "@couldNotLoadUISettings": {
+    "description": "Message shown when the UI settings could not be loaded"
+  },
+  "couldNotLoadUser": "无法加载用户，请重试。",
+  "couldNotLoadUserProfile": "无法加载用户资料，请重试。",
+  "@couldNotLoadUserProfile": {
+    "description": "Message shown when the user profile could not be loaded from the server."
+  },
+  "couldNotLoadUsers": "无法加载用户列表，请重试。",
+  "couldNotOpenFilePermissionDenied": "无法打开文件：权限被拒绝。",
+  "@couldNotOpenFilePermissionDenied": {},
+  "couldNotReachYourPaperlessServer": "连不上你的 Paperless 服务器，它在运行吗？",
+  "@couldNotReachYourPaperlessServer": {},
+  "couldNotUpdateCorrespondent": "无法更新通信方，请重试。",
+  "@couldNotUpdateCorrespondent": {
+    "description": "Message shown when a correspondent could not be updated"
+  },
+  "couldNotUpdateCustomField": "无法更新自定义字段，请重试。",
+  "couldNotUpdateDocument": "无法更新文档，请重试。",
+  "@couldNotUpdateDocument": {},
+  "couldNotUpdateDocumentType": "无法更新文档类型，请重试。",
+  "@couldNotUpdateDocumentType": {
+    "description": "Message shown when a document type could not be updated"
+  },
+  "couldNotUpdateSavedView": "无法更新已保存视图，请重试。",
+  "@couldNotUpdateSavedView": {
+    "description": "Message shown when a saved view could not be updated"
+  },
+  "couldNotUpdateStoragePath": "无法更新存储路径，请重试。",
+  "couldNotUpdateTag": "无法更新标签，请重试。",
+  "@couldNotUpdateTag": {
+    "description": "Message shown when a tag could not be updated"
+  },
+  "couldNotUpdateUser": "无法更新用户，请重试。",
+  "couldNotUploadDocument": "无法上传文档，请重试。",
+  "@couldNotUploadDocument": {},
+  "countSelected": "已选 {count} 个",
+  "@countSelected": {
+    "description": "Displayed in the appbar when at least one document is selected.",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "create": "创建",
+  "@create": {},
+  "createdAt": "创建时间",
+  "@createdAt": {},
+  "createFromCurrentFilter": "按当前筛选条件创建",
+  "@createFromCurrentFilter": {
+    "description": "Tooltip of the \"New saved view\" button"
+  },
+  "createInboxTag": "创建收件箱标签",
+  "createsASavedViewBasedOnTheCurrentFilterCriteria": "基于当前筛选条件创建一个新视图。",
+  "@createsASavedViewBasedOnTheCurrentFilterCriteria": {},
+  "createViewsToQuicklyFilterYourDocuments": "建几个视图，以后筛文档更快。",
+  "@createViewsToQuicklyFilterYourDocuments": {},
+  "customFieldCreatedSuccessfully": "自定义字段创建成功。",
+  "@customFieldCreatedSuccessfully": {},
+  "customFieldDataType": "数据类型",
+  "@customFieldDataType": {},
+  "customFieldDeletedSuccessfully": "自定义字段已删除。",
+  "@customFieldDeletedSuccessfully": {},
+  "customFieldMonetaryDefaultCurrencyHelperText": "输入默认货币（如 USD、EUR、GBP）",
+  "@customFieldMonetaryDefaultCurrencyHelperText": {
+    "description": "Helper text for the default currency field in a custom monetary field"
+  },
+  "customFieldMonetaryDefaultCurrencyHintText": "填你所在地区的 ISO 货币代码（USD、EUR、GBP 等）",
+  "@customFieldMonetaryDefaultCurrencyHintText": {
+    "description": "Hint text for the default currency field in a custom monetary field"
+  },
+  "customFieldMonetaryDefaultCurrencyLabel": "默认货币",
+  "@customFieldMonetaryDefaultCurrencyLabel": {
+    "description": "Label for the default currency field in a custom monetary field"
+  },
+  "customFieldName": "字段名称",
+  "@customFieldName": {},
+  "customFields": "自定义字段",
+  "@customFields": {},
+  "customFieldSelectAddOption": "添加选项",
+  "@customFieldSelectAddOption": {
+    "description": "Label for the button to add a new option to a custom field with select data type"
+  },
+  "customFieldSelectOptionHintText": "选项 {index}",
+  "@customFieldSelectOptionHintText": {
+    "description": "Hint text for the text field to add or edit an option of a custom field with select data type",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "customFieldSelectOptions": "选项",
+  "@customFieldSelectOptions": {
+    "description": "Label shown above the options of a custom field with select data type"
+  },
+  "customFieldTypeBoolean": "布尔",
+  "customFieldTypeDate": "日期",
+  "customFieldTypeDocumentLink": "文档链接",
+  "customFieldTypeFloat": "浮点数",
+  "customFieldTypeInteger": "整数",
+  "customFieldTypeMonetary": "货币",
+  "customFieldTypeSelect": "单选项",
+  "customFieldTypeText": "文本",
+  "customFieldTypeUrl": "网址",
+  "customFieldUpdatedSuccessfully": "自定义字段已更新。",
+  "@customFieldUpdatedSuccessfully": {},
+  "dark": "深色",
+  "@dark": {},
+  "darkTheme": "深色主题",
+  "@darkTheme": {},
+  "dateOutOfRange": "日期必须在 {firstDate} 到 {lastDate} 之间。",
+  "@dateOutOfRange": {
+    "description": "Error message shown when the user tries to select a date outside of the allowed range.",
+    "placeholders": {
+      "firstDate": {
+        "type": "DateTime",
+        "format": "yMd"
+      },
+      "lastDate": {
+        "type": "DateTime",
+        "format": "yMd"
+      }
+    }
+  },
+  "days": "{count, plural, zero{天} one{天} other{天}}",
+  "@days": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "defaultDownloadFileType": "默认下载文件类型",
+  "@defaultDownloadFileType": {
+    "description": "Label indicating the default filetype to download (one of archived, original and always ask)"
+  },
+  "defaultShareFileType": "默认分享文件类型",
+  "@defaultShareFileType": {
+    "description": "Label indicating the default filetype to share (one of archived, original and always ask)"
+  },
+  "delete": "删除",
+  "@delete": {},
+  "deleteAllScans": "删除全部扫描件",
+  "@deleteAllScans": {},
+  "deleteCustomFieldWarningText": "有文档引用了这个自定义字段。删除后，所有引用都会一并清掉。要继续吗？",
+  "@deleteCustomFieldWarningText": {},
+  "deleteDocument": "删除文档",
+  "@deleteDocument": {
+    "description": "Used as an action label on each inbox item"
+  },
+  "deleteDocumentTooltip": "删除",
+  "@deleteDocumentTooltip": {
+    "description": "Tooltip shown for the delete button on details page"
+  },
+  "deleteLabelWarningText": "有文档引用了这个标签。删除后，所有引用都会一并清掉。要继续吗？",
+  "@deleteLabelWarningText": {},
+  "deleteView": "确定删除视图 {name}？",
+  "@deleteView": {},
+  "descending": "降序",
+  "@descending": {},
+  "detailed": "详细",
+  "@detailed": {},
+  "developedBy": "开发者：{name}。",
+  "@developedBy": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "disableAnimations": "关闭动画",
+  "disableAnimationsDescription": "关掉页面转场和大部分动画。这是系统无障碍设置生效之前的临时办法。",
+  "disableMatching": "不自动给文档打标签",
+  "@disableMatching": {
+    "description": "One of the options for automatic tagging of documents"
+  },
+  "discard": "放弃",
+  "discardChanges": "放弃更改？",
+  "@discardChanges": {
+    "description": "Title of the alert dialog shown when a user tries to close a view with unsaved changes."
+  },
+  "discardChangesWarning": "还有没保存的更改。继续的话所有修改都会丢失，确定放弃吗？",
+  "@discardChangesWarning": {
+    "description": "Warning message shown when the user tries to close a route without saving the changes."
+  },
+  "discardFile": "放弃文件？",
+  "discardRemainingScans": "放弃剩余的扫描件？",
+  "discardScannedDocuments": "确定要放弃已扫描的文档吗？",
+  "discardSharedFileHint": "分享过来的文件还没处理，确定放弃吗？",
+  "disconnect": "断开连接",
+  "@disconnect": {
+    "description": "Logout button label"
+  },
+  "documentContainsAllOfTheseWords": "文档包含以下全部词",
+  "@documentContainsAllOfTheseWords": {},
+  "documentContainsAnyOfTheseWords": "文档包含以下任意一个词",
+  "@documentContainsAnyOfTheseWords": {},
+  "documentContainsAWordSimilarToThisWord": "文档包含与这个词相近的词",
+  "@documentContainsAWordSimilarToThisWord": {},
+  "documentContainsThisString": "文档包含这个字符串",
+  "@documentContainsThisString": {},
+  "documentMatchesThisRegularExpression": "文档匹配这个正则表达式",
+  "@documentMatchesThisRegularExpression": {},
+  "documents": "文档",
+  "@documents": {},
+  "documentsAssigned": "{count, plural, zero{没有文档} one{1 个文档} other{{count} 个文档}}",
+  "@documentsAssigned": {
+    "description": "Text shown with a correspondent, document type etc. to indicate the number of documents this filter will maximally yield."
+  },
+  "documentsInInbox": "收件箱里的文档",
+  "documentsSuccessfullyDeleted": "文档已删除。",
+  "@documentsSuccessfullyDeleted": {},
+  "documentSuccessfullyDeleted": "文档已删除。",
+  "@documentSuccessfullyDeleted": {},
+  "documentSuccessfullyDownloaded": "文档已下载。",
+  "@documentSuccessfullyDownloaded": {},
+  "documentSuccessfullyUpdated": "文档已更新。",
+  "@documentSuccessfullyUpdated": {},
+  "documentSuccessfullyUploadedProcessing": "文档已上传，正在处理…",
+  "@documentSuccessfullyUploadedProcessing": {},
+  "documentType": "文档类型",
+  "@documentType": {},
+  "documentTypes": "文档类型",
+  "@documentTypes": {},
+  "documentUploadUploading": "正在上传…",
+  "donate": "捐赠",
+  "@donate": {
+    "description": "Label of the in-app donate button"
+  },
+  "donateCoffee": "请我喝杯咖啡",
+  "@donateCoffee": {
+    "description": "Label displayed in the app drawer"
+  },
+  "donationDialogContent": "谢谢你愿意支持这个应用！由于 Google 和 Apple 的支付政策，应用内不能出现任何指向捐赠的链接，甚至连指向项目仓库的链接在这个场景下也不允许。所以请到项目 README 里的「Donations」一节看看。你的支持非常珍贵，是让这个应用继续开发下去的动力，谢谢！",
+  "@donationDialogContent": {
+    "description": "Text displayed in the donation dialog"
+  },
+  "done": "完成",
+  "@done": {},
+  "downloadDocumentTooltip": "下载",
+  "@downloadDocumentTooltip": {
+    "description": "Tooltip shown for the download button on details page"
+  },
+  "doYouReallyWantToDeleteThisView": "确实要删掉这个视图吗？",
+  "@doYouReallyWantToDeleteThisView": {},
+  "dynamicColorScheme": "动态",
+  "@dynamicColorScheme": {},
+  "edit": "编辑",
+  "@edit": {},
+  "editCustomField": "编辑自定义字段",
+  "@editCustomField": {},
+  "editDocument": "编辑文档",
+  "@editDocument": {},
+  "editDocumentTooltip": "编辑",
+  "@editDocumentTooltip": {
+    "description": "Tooltip shown for the edit button on details page"
+  },
+  "editView": "编辑视图",
+  "@editView": {
+    "description": "Title of the edit saved view page"
+  },
+  "enabled": "已启用",
+  "errorRetrievingServerVersion": "解析服务器版本时出错。",
+  "@errorRetrievingServerVersion": {
+    "description": "Message shown at the bottom of the settings page when the remote server version could not be resolved."
+  },
+  "exact": "精确",
+  "@exact": {},
+  "exclude": "排除",
+  "export": "导出",
+  "@export": {
+    "description": "Label for button that exports scanned images to pdf (before upload)"
+  },
+  "exportScansToPdf": "把扫描件导出成 PDF",
+  "@exportScansToPdf": {
+    "description": "title of the alert dialog when exporting scans to pdf"
+  },
+  "extended": "扩展",
+  "@extended": {},
+  "fetchingUserInformation": "正在获取用户信息…",
+  "@fetchingUserInformation": {
+    "description": "Message shown when the app loads user data from the server"
+  },
+  "fileFormatNotSupported": "不支持这种文件格式。",
+  "@fileFormatNotSupported": {},
+  "fileName": "文件名",
+  "@fileName": {},
+  "filterDocuments": "筛选文档",
+  "@filterDocuments": {
+    "description": "Title of the document filter"
+  },
+  "filterTags": "筛选标签…",
+  "@filterTags": {},
+  "findTheSourceCodeOn": "源代码在",
+  "@findTheSourceCodeOn": {
+    "description": "Text before link to Paperless Mobile GitHub"
+  },
+  "freeBytes": "可用 {byteString}",
+  "@freeBytes": {
+    "description": "Text shown for clear storage settings"
+  },
+  "freedDiskSpace": "已释放 {bytes} 磁盘空间。",
+  "@freedDiskSpace": {
+    "description": "Message shown after clearing storage"
+  },
+  "fuzzy": "模糊",
+  "@fuzzy": {},
+  "gotIt": "知道了！",
+  "@gotIt": {},
+  "goToLogin": "去登录",
+  "@goToLogin": {
+    "description": "Label of the button shown on the login page to skip logging in to existing accounts and navigate user to login page"
+  },
+  "grid": "网格",
+  "@grid": {},
+  "headerNameAlreadyExists": "这个 HTTP 头已经存在。",
+  "headerNameMustNotBeEmpty": "头名称不能为空",
+  "headerValueMustNotBeEmpty": "头内容不能为空",
+  "hidePdf": "隐藏 PDF",
+  "@hidePdf": {
+    "description": "Tooltip shown on the \"show pdf\" icon button on the document edit page"
+  },
+  "hintYouCanAlsoSpecifyRelativeValues": "提示：除了具体日期，也可以写相对于今天的时间范围。",
+  "@hintYouCanAlsoSpecifyRelativeValues": {
+    "description": "Displayed in the extended date range picker"
+  },
+  "home": "首页",
+  "@home": {
+    "description": "Label of the \"Home\" route"
+  },
+  "hostCouldNotBeResolved": "解析不了主机名。请检查服务器地址和网络连接。",
+  "@hostCouldNotBeResolved": {},
+  "inbox": "收件箱",
+  "@inbox": {},
+  "inboxItemReloadSuggestions": "重新加载建议",
+  "inboxTag": "收件箱标签",
+  "@inboxTag": {},
+  "include": "包含",
+  "incorrectOrMissingCertificatePassphrase": "证书口令不对或没填。",
+  "@incorrectOrMissingCertificatePassphrase": {},
+  "invalidAddress": "地址无效。",
+  "@invalidAddress": {},
+  "invalidApiKey": "API 密钥无效。",
+  "@invalidApiKey": {
+    "description": "Message shown when the provided API key is invalid."
+  },
+  "invalidCertificateFormat": "证书格式不对，只支持 .pfx",
+  "@invalidCertificateFormat": {},
+  "invalidCertificateOrMissingPassphrase": "证书无效或缺少口令，请重试",
+  "@invalidCertificateOrMissingPassphrase": {},
+  "invalidFilenameCharacter": "文件名里有非法字符：{characters}",
+  "@invalidFilenameCharacter": {
+    "description": "For validating filename in export dialogue"
+  },
+  "key": "键",
+  "labels": "标签",
+  "@labels": {},
+  "language": "语言",
+  "@language": {},
+  "languageAndVisualAppearance": "语言与外观",
+  "@languageAndVisualAppearance": {},
+  "last": "最新",
+  "@last": {},
+  "last3Months": "近 3 个月",
+  "@last3Months": {},
+  "last7Days": "近 7 天",
+  "@last7Days": {},
+  "lastMonth": "上个月",
+  "@lastMonth": {},
+  "lastNDays": "{count, plural, zero{} one{昨天} other{近 {count} 天}}",
+  "@lastNDays": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lastNMonths": "{count, plural, zero{} one{上个月} other{近 {count} 个月}}",
+  "@lastNMonths": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lastNWeeks": "{count, plural, zero{} one{上周} other{近 {count} 周}}",
+  "@lastNWeeks": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lastNYears": "{count, plural, zero{} one{去年} other{近 {count} 年}}",
+  "@lastNYears": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lastYear": "去年",
+  "@lastYear": {},
+  "learnMatchingAutomatically": "自动学习匹配规则",
+  "@learnMatchingAutomatically": {},
+  "light": "浅色",
+  "@light": {},
+  "lightTheme": "浅色主题",
+  "@lightTheme": {},
+  "linkedDocuments": "关联文档",
+  "@linkedDocuments": {},
+  "list": "列表",
+  "@list": {},
+  "liveDetectionDescription": "实时显示检测到的文档区域。",
+  "liveDetectionEnabled": "手动拍摄",
+  "livePreview": "实时预览",
+  "loadFullContent": "加载完整内容",
+  "@loadFullContent": {},
+  "loadInboxItemSuggestions": "加载建议",
+  "@loadInboxItemSuggestions": {},
+  "loadingLogsFrom": "正在加载 {date} 的日志…",
+  "@loadingLogsFrom": {},
+  "logfileBottomReached": "已经到日志文件末尾了。",
+  "@logfileBottomReached": {},
+  "loggedInAs": "已登录为 {name}",
+  "@loggedInAs": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "loggingOut": "正在退出…",
+  "@loggingOut": {},
+  "loginPageReachabilityMissingClientCertificateText": "服务器要求客户端证书但没有收到，请提供证书。",
+  "@loginPageReachabilityMissingClientCertificateText": {},
+  "loginPageSignInTitle": "登录",
+  "@loginPageSignInTitle": {},
+  "loginRequiredPermissionsHint": "从 paperless-ngx 1.14.0 起，使用 Paperless Mobile 需要一组最基本的用户权限。请确保要登录的用户拥有「查看其他用户」（User → View）和「查看设置」（UISettings → View）的权限。如果没有，请联系你的 paperless-ngx 服务器管理员。",
+  "@loginRequiredPermissionsHint": {
+    "description": "Hint shown on the login page informing the user of the required permissions to use the app."
+  },
+  "logInToExistingAccount": "登录已有账户",
+  "@logInToExistingAccount": {
+    "description": "Title shown on login page if at least one user is already known to the app."
+  },
+  "logout": "退出登录",
+  "@logout": {
+    "description": "Generic Logout label"
+  },
+  "managePermissions": "管理权限",
+  "@managePermissions": {
+    "description": "Button which leads user to manage permissions page"
+  },
+  "mangeFilesAndStorageSpace": "管理文件与存储空间",
+  "@mangeFilesAndStorageSpace": {},
+  "markAllAsSeen": "全部标记为已读？",
+  "@markAllAsSeen": {},
+  "markAsSeen": "标记为已读",
+  "@markAsSeen": {},
+  "match": "匹配",
+  "@match": {},
+  "matchingAlgorithm": "匹配算法",
+  "@matchingAlgorithm": {},
+  "mediaFilename": "媒体文件名",
+  "@mediaFilename": {},
+  "metaData": "元数据",
+  "@metaData": {
+    "description": "Label shown in the tabbar on details page"
+  },
+  "mfaCodeInvalidLengthValidationMessage": "验证码必须是 6 位数字。",
+  "@mfaCodeInvalidLengthValidationMessage": {},
+  "mfaCodeRequired": "需要两步验证码",
+  "@mfaCodeRequired": {},
+  "mfaCodeRequiredValidationMessage": "请输入两步验证码。",
+  "@mfaCodeRequiredValidationMessage": {},
+  "mfaFormFieldHint": "你的账户开了两步验证，请输入验证码：",
+  "@mfaFormFieldHint": {},
+  "misc": "其他",
+  "@misc": {},
+  "missingPermissions": "你没有执行这个操作所需的权限。",
+  "@missingPermissions": {
+    "description": "Message shown in a snackbar when a user without the reequired permissions performs an action."
+  },
+  "modifiedAt": "修改时间",
+  "@modifiedAt": {},
+  "months": "{count, plural, zero{} one{个月} other{个月}}",
+  "@months": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "name": "名称",
+  "@name": {},
+  "newDocumentAvailable": "有新文档！",
+  "@newDocumentAvailable": {},
+  "newerVersionAvailable": "有新版本：",
+  "@newerVersionAvailable": {},
+  "newNote": "新建备注",
+  "@newNote": {},
+  "newView": "新建视图",
+  "@newView": {},
+  "next": "下一步",
+  "@next": {},
+  "nFiltersSet": "{count, plural, zero{已设置 {count} 个筛选} one{已设置 {count} 个筛选} other{已设置 {count} 个筛选}}",
+  "@nFiltersSet": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "noAppToDisplayPDFFilesFound": "没找到能打开 PDF 的应用！",
+  "@noAppToDisplayPDFFilesFound": {},
+  "noCorrespondentsSetUp": "你还没有建过任何通信方。",
+  "@noCorrespondentsSetUp": {},
+  "noCustomFieldsSetUp": "你还没有建过任何自定义字段。",
+  "@noCustomFieldsSetUp": {},
+  "noDocumentsFound": "没找到文档。",
+  "@noDocumentsFound": {
+    "description": "Message shown when no documents were found."
+  },
+  "noDocumentsScannedYet": "还没扫描过任何文档。",
+  "@noDocumentsScannedYet": {},
+  "noDocumentTypesSetUp": "你还没有建过任何文档类型。",
+  "@noDocumentTypesSetUp": {},
+  "noInboxTagsSetUpHint": "收件箱标签会自动加到新收到的文档上。建一个标签，之后收到的文档就会出现在这里等你处理。",
+  "@noInboxTagsSetUpHint": {},
+  "noItemsFound": "什么都没有！",
+  "@noItemsFound": {},
+  "noLogsFoundOn": "{date} 没有日志。",
+  "@noLogsFoundOn": {},
+  "noMatchesFound": "没有匹配结果。",
+  "@noMatchesFound": {
+    "description": "Displayed when no documents were found in the document search."
+  },
+  "none": "无",
+  "@none": {
+    "description": "One of available enum values of matching algorithm for tags"
+  },
+  "noStoragePathsSetUp": "你还没有建过任何存储路径。",
+  "@noStoragePathsSetUp": {},
+  "noSuggestionsForThisDocument": "暂无建议。",
+  "noTagsSetUp": "你还没有建过任何标签。",
+  "@noTagsSetUp": {},
+  "notAssigned": "未分配",
+  "@notAssigned": {},
+  "notes": "{count, plural, zero{备注} one{备注} other{备注}}",
+  "notesMarkdownSyntaxSupportHint": "Paperless Mobile 可以用基础 Markdown 语法渲染备注，试试看！",
+  "notificationDownloadComplete": "下载完成",
+  "@notificationDownloadComplete": {
+    "description": "Notification title when a download has been completed."
+  },
+  "notificationDownloadingDocument": "正在下载文档",
+  "@notificationDownloadingDocument": {
+    "description": "Notification title shown when a document download is pending"
+  },
+  "noViewsMarkedInSidebar": "你还没标记过要在侧边栏显示哪个视图。",
+  "nUnseen": "{count} 条未读",
+  "@nUnseen": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "ok": "确定",
+  "@ok": {},
+  "oops": "哎呀。",
+  "@oops": {},
+  "openInSystemViewer": "用系统应用打开",
+  "@openInSystemViewer": {},
+  "or": "或",
+  "@or": {
+    "description": "Used on the scanner page between both main actions when no scans have been captured."
+  },
+  "orderBy": "排序方式",
+  "@orderBy": {},
+  "original": "原始文件",
+  "@original": {
+    "description": "Option to chose when downloading a document"
+  },
+  "originalFilename": "原始文件名",
+  "@originalFilename": {},
+  "originalFileSize": "原始文件大小",
+  "@originalFileSize": {},
+  "originalMD5Checksum": "原始 MD5 校验值",
+  "@originalMD5Checksum": {},
+  "originalMIMEType": "原始 MIME 类型",
+  "@originalMIMEType": {},
+  "overview": "概览",
+  "@overview": {
+    "description": "Label shown in the tabbar on details page"
+  },
+  "owner": "所有者",
+  "@owner": {},
+  "paperlessServerVersion": "Paperless 服务器版本",
+  "@paperlessServerVersion": {},
+  "passphrase": "口令",
+  "@passphrase": {},
+  "password": "密码",
+  "@password": {},
+  "passwordMustNotBeEmpty": "密码不能为空。",
+  "@passwordMustNotBeEmpty": {},
+  "pendingFiles": "待处理文件",
+  "@pendingFiles": {},
+  "permissions": "权限",
+  "@permissions": {},
+  "persistingUserInformation": "正在保存用户信息…",
+  "@persistingUserInformation": {},
+  "pleaseProvideCredentialsOrApiKey": "请提供用户名和密码，或者 API 密钥。",
+  "@pleaseProvideCredentialsOrApiKey": {},
+  "prepareDocument": "准备文档",
+  "@prepareDocument": {},
+  "preview": "预览",
+  "@preview": {
+    "description": "Title of the document preview page"
+  },
+  "previewScan": "预览",
+  "@previewScan": {},
+  "previewTooltip": "预览",
+  "@previewTooltip": {
+    "description": "Tooltip shown for the preview button on details page"
+  },
+  "print": "打印",
+  "@print": {
+    "description": "Tooltip for print button"
+  },
+  "quickAction": "快捷操作",
+  "@quickAction": {},
+  "refresh": "刷新",
+  "@refresh": {},
+  "regularExpression": "正则表达式",
+  "@regularExpression": {},
+  "relative": "相对",
+  "@relative": {},
+  "reload": "重新加载",
+  "@reload": {},
+  "rememberDecision": "记住我的选择",
+  "@rememberDecision": {},
+  "remove": "移除",
+  "@remove": {},
+  "removeDocumentFromInbox": "文档已从收件箱移除。",
+  "@removeDocumentFromInbox": {},
+  "removeFromSearchHistory": "从搜索历史里移除？",
+  "@removeFromSearchHistory": {},
+  "removeQueryFromSearchHistory": "把这条查询从搜索历史里移除？",
+  "@removeQueryFromSearchHistory": {},
+  "removeUser": "移除用户",
+  "@removeUser": {},
+  "removeUserAndLogOut": "移除用户并退出登录",
+  "@removeUserAndLogOut": {},
+  "report": "反馈",
+  "@report": {},
+  "reportABug": "报告问题",
+  "@reportABug": {},
+  "requestTimedOut": "请求服务器超时。",
+  "@requestTimedOut": {},
+  "reset": "重置",
+  "@reset": {},
+  "resetFilter": "重置筛选",
+  "@resetFilter": {},
+  "resolvingServerVersion": "正在解析服务器版本…",
+  "@resolvingServerVersion": {
+    "description": "Message shown while the app is loading the remote server version."
+  },
+  "restoringSession": "正在恢复会话…",
+  "@restoringSession": {
+    "description": "Message shown when the user opens the app and the previous user is tried to be authenticated and logged in"
+  },
+  "results": "结果",
+  "@results": {
+    "description": "Label displayed above search results in document search."
+  },
+  "save": "保存",
+  "@save": {},
+  "saveChanges": "保存更改",
+  "@saveChanges": {},
+  "savedViewChangedDialogContent": "当前视图的筛选条件改了。重置筛选会丢掉这些改动，还要继续吗？",
+  "@savedViewChangedDialogContent": {
+    "description": "Content of the alert dialog shown when all of the following applies:\r\n* User has saved view selected\r\n* User has performed changes to the current document filter\r\n* User now tries to reset this filter without having saved the changes to the view."
+  },
+  "savedViewSuccessfullyUpdated": "已保存视图已更新。",
+  "@savedViewSuccessfullyUpdated": {
+    "description": "Message shown when a saved view was successfully updated."
+  },
+  "saveLogsToFile": "把日志存成文件",
+  "scan": "扫描",
+  "@scan": {},
+  "scanADocument": "扫描文档",
+  "@scanADocument": {},
+  "scanAssist": "扫描辅助",
+  "scanAssistDisabled": "已关闭",
+  "scanner": "扫描仪",
+  "@scanner": {},
+  "scrollToTop": "回到顶部",
+  "@scrollToTop": {},
+  "search": "搜索",
+  "@search": {},
+  "searchContent": "搜索内容",
+  "searchCustomFields": "搜索自定义字段",
+  "searchDocuments": "搜索文档",
+  "@searchDocuments": {},
+  "security": "安全",
+  "@security": {},
+  "select": "选择",
+  "@select": {},
+  "selectDateRange": "选择日期范围",
+  "@selectDateRange": {},
+  "selectFile": "选择文件…",
+  "@selectFile": {},
+  "selectLogLevels": "选择日志级别",
+  "serverAddress": "服务器地址",
+  "@serverAddress": {},
+  "serverAddressMustIncludeAScheme": "服务器地址要带上协议（比如 http://）。",
+  "@serverAddressMustIncludeAScheme": {},
+  "serverAddressMustNotBeEmpty": "服务器地址不能为空。",
+  "@serverAddressMustNotBeEmpty": {},
+  "settings": "设置",
+  "@settings": {},
+  "setUpYourInbox": "请先设置收件箱",
+  "shareTooltip": "分享",
+  "@shareTooltip": {
+    "description": "Tooltip shown for the share button on details page"
+  },
+  "showAll": "全部显示",
+  "@showAll": {
+    "description": "Button label shown on a saved view preview to open this view in the documents page"
+  },
+  "showInSidebar": "在侧边栏显示",
+  "@showInSidebar": {},
+  "showOnDashboard": "在首页显示",
+  "@showOnDashboard": {},
+  "showPdf": "显示 PDF",
+  "@showPdf": {
+    "description": "Tooltip shown on the \"show pdf\" button on the document edit page"
+  },
+  "signIn": "登录",
+  "@signIn": {},
+  "signInToServer": "登录到 {serverAddress}",
+  "@signInToServer": {
+    "placeholders": {
+      "serverAddress": {}
+    }
+  },
+  "similarDocuments": "相似文档",
+  "@similarDocuments": {
+    "description": "Label shown in the tabbar on details page"
+  },
+  "skipEditingReceivedFiles": "跳过编辑收到的文件",
+  "sourceCode": "源代码",
+  "startTyping": "开始输入…",
+  "@startTyping": {},
+  "statistics": "统计",
+  "storage": "存储",
+  "@storage": {},
+  "storagePath": "存储路径",
+  "@storagePath": {},
+  "storagePathDay": "日",
+  "@storagePathDay": {},
+  "storagePathMonth": "月",
+  "@storagePathMonth": {},
+  "storagePaths": "存储路径",
+  "@storagePaths": {},
+  "storagePathYear": "年",
+  "@storagePathYear": {},
+  "suggestions": "建议：",
+  "@suggestions": {},
+  "suggestionSuccessfullyApplied": "建议已应用。",
+  "@suggestionSuccessfullyApplied": {},
+  "swipeLeftToMarkADocumentAsSeen": "提示：向左滑动可以把文档标记为已读，并移除它身上的所有收件箱标签。",
+  "@swipeLeftToMarkADocumentAsSeen": {},
+  "switchAccount": "切换",
+  "@switchAccount": {
+    "description": "Label for switch account action"
+  },
+  "switchAccountTitle": "切换账户",
+  "@switchAccountTitle": {
+    "description": "Title of the dialog shown after adding an account, asking the user whether to switch to the newly added account or not."
+  },
+  "switchingAccountsPleaseWait": "正在切换账户，请稍候…",
+  "@switchingAccountsPleaseWait": {
+    "description": "Message shown while switching accounts is in progress."
+  },
+  "switchToNewAccount": "要切换到新账户吗？随时可以切回来。",
+  "@switchToNewAccount": {
+    "description": "Content of the dialog shown after adding an account, asking the user whether to switch to the newly added account or not."
+  },
+  "synchronizeTitleAndFilename": "同步标题与文件名",
+  "@synchronizeTitleAndFilename": {},
+  "system": "系统",
+  "@system": {},
+  "systemTheme": "跟随系统主题",
+  "@systemTheme": {},
+  "tags": "标签",
+  "@tags": {},
+  "testConnection": "测试连接",
+  "@testConnection": {
+    "description": "Button label shown on login page. Allows user to test whether the server is reachable or not."
+  },
+  "testingConnection": "正在测试连接…",
+  "@testingConnection": {
+    "description": "Text shown while the app tries to establish a connection to the specified host."
+  },
+  "theme": "主题",
+  "@theme": {
+    "description": "Title of the theme mode setting"
+  },
+  "thereAreNoPendingFiles": "没有待处理的文件。",
+  "thereSeemsToBeNothingHere": "这里好像什么都没有…",
+  "@thereSeemsToBeNothingHere": {},
+  "thisActionIsIrreversibleDoYouWishToProceedAnyway": "这个操作不可撤销，仍要继续吗？",
+  "@thisActionIsIrreversibleDoYouWishToProceedAnyway": {},
+  "thisFieldIsRequired": "这一项必填！",
+  "@thisFieldIsRequired": {
+    "description": "Message shown below the form field when a required field has not been filled out."
+  },
+  "timeUnit": "时间单位",
+  "@timeUnit": {},
+  "title": "标题",
+  "@title": {},
+  "titleAndContent": "标题与内容",
+  "@titleAndContent": {},
+  "today": "今天",
+  "@today": {},
+  "totalCharacters": "字符总数",
+  "totalDocuments": "文档总数",
+  "tryAgain": "重试",
+  "unauthorizedErrorMessage": "你没有执行这个操作的权限。请联系管理员，或确认自己拥有所需权限。",
+  "undo": "撤销",
+  "@undo": {},
+  "unsupportedVersionTitle": "不支持的 API 版本",
+  "unsupportedVersionWarning": "你的 paperless-ngx 实例报告的 API 版本（{apiVersion}）不被当前版本的应用正式支持。最新支持的 API 版本是 {latestSupportedApiVersion}。\n\n出现这种情况，可能是你的服务器跑的是较旧的 paperless-ngx，也可能是最近一次应用更新移除了对那个版本的兼容。\n\n因此部分功能可能不正常，应用也可能行为异常甚至崩溃。\n\n想要最好的体验，请把 paperless-ngx 升到受支持的版本，或者从 GitHub / F-Droid 装一个旧版应用。",
+  "@unsupportedVersionWarning": {
+    "placeholders": {
+      "apiVersion": {
+        "type": "int"
+      }
+    }
+  },
+  "upload": "上传",
+  "@upload": {},
+  "uploadADocumentFromThisDevice": "从本机上传文档",
+  "@uploadADocumentFromThisDevice": {
+    "description": "Button label on scanner page"
+  },
+  "uploadAll": "全部上传",
+  "@uploadAll": {
+    "description": "Button label on scanner page when scans have been captured and are ready to be uploaded."
+  },
+  "uploadInferValuesHint": "如果你给这些字段填了值，paperless 就不会再去推导。想让服务器自动填，就把这些字段留空。",
+  "@uploadInferValuesHint": {},
+  "uploadScansAsPdf": "以 PDF 形式上传扫描件",
+  "@uploadScansAsPdf": {
+    "description": "Title of the setting which toggles whether scans are always uploaded as pdf"
+  },
+  "uploadStatusDocumentReceived": "已收到文档",
+  "uploadWithoutPromptingUploadForm": "和应用分享文件时始终直接上传，不弹上传表单。",
+  "userAlreadyExists": "这个用户已经存在。",
+  "@userAlreadyExists": {
+    "description": "Error message shown when the user tries to add an already existing account."
+  },
+  "userIsNotAuthenticated": "用户未通过验证。",
+  "@userIsNotAuthenticated": {},
+  "username": "用户名",
+  "@username": {},
+  "usernameMustNotBeEmpty": "用户名不能为空。",
+  "@usernameMustNotBeEmpty": {},
+  "userNotFound": "找不到这个用户。",
+  "@userNotFound": {
+    "description": "Message shown when the specified user (e.g. by id) could not be found"
+  },
+  "useTheConfiguredBiometricFactorToAuthenticate": "用已配置的生物识别方式验证身份，解锁你的文档。",
+  "@useTheConfiguredBiometricFactorToAuthenticate": {},
+  "value": "值",
+  "verifyIdentity": "验证身份",
+  "@verifyIdentity": {},
+  "verifyYourIdentity": "验证你的身份",
+  "@verifyYourIdentity": {},
+  "version": "版本 {versionCode}",
+  "views": "视图",
+  "@views": {},
+  "weeks": "{count, plural, zero{} one{周} other{周}}",
+  "@weeks": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "welcomeUser": "欢迎，{name}！",
+  "@welcomeUser": {
+    "description": "Top message shown on the home page"
+  },
+  "years": "{count, plural, zero{} one{年} other{年}}",
+  "@years": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "yesterday": "昨天",
+  "@yesterday": {},
+  "youAreCurrentlyOffline": "你现在处于离线状态，请确认网络已连上。",
+  "@youAreCurrentlyOffline": {},
+  "youDidNotSaveAnyViewsYet": "你还没有保存过任何视图。",
+  "@youDidNotSaveAnyViewsYet": {
+    "description": "Message shown when there are no saved views yet."
+  },
+  "youDoNotHaveUnseenDocuments": "没有未读文档。",
+  "@youDoNotHaveUnseenDocuments": {},
+  "youHaveNoViewsOnYourDashboardYet": "你还没往首页加过任何视图。",
+  "@youHaveNoViewsOnYourDashboardYet": {},
+  "youreOffline": "你处于离线状态。",
+  "@youreOffline": {},
+  "scannerParameterAdvancedScannerSettings": "高级扫描仪设置",
+  "@scannerParameterAdvancedScannerSettings": {},
+  "scannerParameterRestoreDefaults": "恢复默认值",
+  "@scannerParameterRestoreDefaults": {},
+  "scannerParameterDefaultScannerParametersRestored": "已恢复默认扫描仪参数",
+  "@scannerParameterDefaultScannerParametersRestored": {},
+  "scannerParameterCameraSettings": "相机设置",
+  "@scannerParameterCameraSettings": {},
+  "scannerParameterResolutionPreset": "分辨率预设",
+  "@scannerParameterResolutionPreset": {},
+  "scannerParameterResetToDefaultValue": "恢复默认值（{value}）",
+  "@scannerParameterResetToDefaultValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "scannerParameterCameraSettingsResolutionPresetDescription": "设置相机传感器的物理分辨率。预设越高，拍出来越清晰越易读；分辨率低一些可以明显提升旧设备上的预览帧率。",
+  "@scannerParameterCameraSettingsResolutionPresetDescription": {},
+  "scannerParameterAutoCaptureParameters": "自动拍摄参数",
+  "@scannerParameterAutoCaptureParameters": {},
+  "scannerParameterStableDuration": "稳定时长",
+  "@scannerParameterStableDuration": {},
+  "scannerParameterStableDurationDescription": "文档要保持静止达到设定的时长，才会触发自动拍摄。短一点扫得飞快，长一点能让镜头有充足时间对焦。",
+  "@scannerParameterStableDurationDescription": {},
+  "scannerParameterPreStableDelay": "预稳定延迟",
+  "@scannerParameterPreStableDelay": {},
+  "scannerParameterPreStableDelayDescription": "刚检测到文档后先暂停一小会儿，再开始算静止时间。数值小就立刻开始拍，数值大就给你留一段从容对齐纸张的缓冲。",
+  "@scannerParameterPreStableDelayDescription": {},
+  "scannerParameterDistanceThreshold": "位移阈值",
+  "@scannerParameterDistanceThreshold": {},
+  "scannerParameterDistanceThresholdDescription": "定义相邻两帧之间允许多大的位移还能算静止。调高能容忍轻微手抖，调低则更严格地防糊。",
+  "@scannerParameterDistanceThresholdDescription": {},
+  "scannerParameterMinConsecutiveSimilarFrames": "最短连续相似帧数",
+  "@scannerParameterMinConsecutiveSimilarFrames": {},
+  "scannerParameterMinConsecutiveSimilarFramesDescription": "通过连续多帧位置一致来保证锁定稳定。数值越高越不容易被背景杂点误触发。",
+  "@scannerParameterMinConsecutiveSimilarFramesDescription": {},
+  "scannerParameterEdgeDetectionParameters": "边缘检测参数（快速预设）",
+  "@scannerParameterEdgeDetectionParameters": {},
+  "scannerParameterResizeThreshold": "缩放阈值",
+  "@scannerParameterResizeThreshold": {},
+  "scannerParameterResizeThresholdDescription": "决定页面检测时所用画面的最大像素尺寸。调小检测更快更跟手，调大则能在较远处更准确地锁定文档。",
+  "@scannerParameterResizeThresholdDescription": {},
+  "scannerParameterBorderPaddingSize": "边缘留白",
+  "@scannerParameterBorderPaddingSize": {},
+  "scannerParameterBorderPaddingSizeDescription": "在画面四周留一圈安全边距来辅助检测。如果文档贴着甚至压住画面边缘时锁不住，试着调大这个值。",
+  "@scannerParameterBorderPaddingSizeDescription": {},
+  "scannerParameterMedianBlurKernel": "中值模糊核",
+  "@scannerParameterMedianBlurKernel": {},
+  "scannerParameterMedianBlurKernelDescription": "在边缘检测前先平滑一下，滤掉传感器噪点。数值大能压住暗光下的颗粒感，但太大会让文档的尖角变糊变圆。",
+  "@scannerParameterMedianBlurKernelDescription": {},
+  "scannerParameterPolygonEpsilonFactor": "多边形近似容差",
+  "@scannerParameterPolygonEpsilonFactor": {},
+  "scannerParameterPolygonEpsilonFactorDescription": "把曲线简化成四边形直线时允许的误差。数值小就严格贴合平整的纸张，数值大则能适应翘起、折叠或弯曲的纸边。",
+  "@scannerParameterPolygonEpsilonFactorDescription": {},
+  "scannerParameterMorphologyKernel": "形态学核",
+  "@scannerParameterMorphologyKernel": {},
+  "scannerParameterMorphologyKernelDescription": "对检测到的轮廓做闭运算。调大能把断裂、模糊的边框接起来，在浅色桌面上拍对比度低的白纸时特别有用。",
+  "@scannerParameterMorphologyKernelDescription": {},
+  "scannerParameterDilateKernel": "膨胀核",
+  "@scannerParameterDilateKernel": {},
+  "scannerParameterDilateKernelDescription": "在最终角点优化前人为加粗轮廓。加粗有助于抓住很细的边线，但过大会让边缘粘在一起跟丢。",
+  "@scannerParameterDilateKernelDescription": {},
+  "scannerParameterMinimumAreaFactor": "最小面积比例",
+  "@scannerParameterMinimumAreaFactor": {},
+  "scannerParameterMinimumAreaFactorDescription": "设定文档轮廓至少要占屏幕面积的百分比才算数。比例高能忽略背景里的小矩形杂物，比例低则可以离得更远拍小票或小文档。",
+  "@scannerParameterMinimumAreaFactorDescription": {}
+}
