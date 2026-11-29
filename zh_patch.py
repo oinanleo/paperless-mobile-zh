@@ -68,6 +68,32 @@ UI = re.compile(
 )
 
 
+# ---- 文件级定点补丁：让应用默认就用简体中文，不跟随系统语言 ----
+FILE_PATCHES = [
+    (
+        "lib/main.dart",
+        "final deviceLocale = _stringToLocale(Platform.localeName);",
+        "final deviceLocale = const Locale('zh');",
+    ),
+]
+
+
+def patch_files(root):
+    for rel, old, new in FILE_PATCHES:
+        path = os.path.join(root, rel)
+        if not os.path.exists(path):
+            print("[zh_patch] 缺失文件: %s" % rel)
+            continue
+        with open(path, encoding="utf-8") as fh:
+            src = fh.read()
+        if old not in src:
+            print("[zh_patch] 未命中(上游已改): %s" % rel)
+            continue
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(src.replace(old, new))
+        print("[zh_patch] 默认语言已改为 zh: %s" % rel)
+
+
 def patch(root):
     lib = os.path.join(root, "lib")
     hit = set()
@@ -104,6 +130,7 @@ def patch(root):
     print("[zh_patch] 替换 %d 处，涉及 %d 个文件" % (total, changed_files))
     if missing:
         print("[zh_patch] 上游已不存在(可清理): %s" % missing)
+    patch_files(root)
     return 0
 
 
