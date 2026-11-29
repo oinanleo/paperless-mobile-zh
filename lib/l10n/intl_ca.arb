@@ -1,0 +1,1201 @@
+{
+  "aboutThisApp": "Sobre l'app",
+  "@aboutThisApp": {
+    "description": "Label for about this app tile displayed in the drawer"
+  },
+  "absolute": "Absolut",
+  "@absolute": {},
+  "account": "Compte",
+  "@account": {},
+  "accounts": "Comptes",
+  "@accounts": {
+    "description": "Title of the account management dialog"
+  },
+  "aClientCertificateWasExpectedButNotSent": "Certificat de client esperat però no trobat. Proporciona un certificat de client vàlid.",
+  "@aClientCertificateWasExpectedButNotSent": {},
+  "add": "Afegir",
+  "addAccount": "Afegir compte",
+  "@addAccount": {
+    "description": "Label of add account action"
+  },
+  "addAdditionalHeadersHint": "Pots afegir capçaleres HTTP per incloure-les amb cada sol·licitud d'API. Això pot ser útil per a esquemes d'autenticació personalitzats, VPN o altres escenaris.",
+  "addAnotherAccount": "Afegir altre compte",
+  "@addAnotherAccount": {},
+  "addCorrespondent": "Nou corresponsal",
+  "@addCorrespondent": {
+    "description": "Title when adding a new correspondent"
+  },
+  "addCustomField": "Nou Camp Personalitzat",
+  "@addCustomField": {},
+  "addCustomFieldToDocument": "Afegir Camp Personalitzat",
+  "addDocumentType": "Nou tipus de document",
+  "@addDocumentType": {
+    "description": "Title when adding a new document type"
+  },
+  "addedAt": "Afegit",
+  "@addedAt": {},
+  "additionalHeaders": "Capçaleres Addicionals",
+  "addNewCorrespondent": "Crear nou corresponsal",
+  "@addNewCorrespondent": {},
+  "addNewCustomField": "Afegir Nou Camp Personalitzat",
+  "@addNewCustomField": {},
+  "addNewDocumentType": "Crea nou tipus de document",
+  "@addNewDocumentType": {},
+  "addNewStoragePath": "Nova ruta emmagatzematge",
+  "@addNewStoragePath": {},
+  "addNewTag": "Afegir nova etiqueta",
+  "@addNewTag": {},
+  "addNote": "Afegir Nota",
+  "addStoragePath": "Nova ruta emmagatzematge",
+  "@addStoragePath": {
+    "description": "Title when adding a new storage path"
+  },
+  "addTag": "Nova Etiqueta",
+  "@addTag": {
+    "description": "Title when adding a new tag"
+  },
+  "advanced": "Avançat",
+  "@advanced": {},
+  "advancedSettings": "Opcions avançades",
+  "@advancedSettings": {},
+  "after": "Després",
+  "@after": {},
+  "all": "Tot",
+  "@all": {},
+  "allScansWillBeMerged": "Els escanejos s'uniran en un únic document PDF.",
+  "allSeen": "Tot vist",
+  "@allSeen": {},
+  "allTags": "Tot",
+  "@allTags": {
+    "description": "Label shown when a document has to be assigned to all selected tags"
+  },
+  "alwaysAsk": "Pregunta sempre",
+  "@alwaysAsk": {
+    "description": "Option to choose when the app should always ask the user which filetype to use"
+  },
+  "amount": "Quantitat",
+  "@amount": {},
+  "anErrorOccurredRemovingTheScans": "Error eliminant escanejos.",
+  "@anErrorOccurredRemovingTheScans": {},
+  "anErrorOccurredWhileTryingToAutocompleteYourQuery": "Error al intentar autocompletar la cerca.",
+  "@anErrorOccurredWhileTryingToAutocompleteYourQuery": {},
+  "anInternetConnectionCouldNotBeEstablished": "No s'ha pogut establir una connexió a internet.",
+  "@anInternetConnectionCouldNotBeEstablished": {},
+  "anUnknownErrorOccurred": "Error desconegut.",
+  "@anUnknownErrorOccurred": {},
+  "any": "Qualsevol",
+  "@any": {},
+  "anyAssigned": "Qualsevol assignat",
+  "@anyAssigned": {},
+  "anyTag": "Qualsevol",
+  "@anyTag": {
+    "description": "Label shown when any tag should be filtered"
+  },
+  "apiKey": "Clau API",
+  "@apiKey": {},
+  "apiKeyMustNotBeEmpty": "Clau APi no pot estar buida.",
+  "@apiKeyMustNotBeEmpty": {},
+  "appearance": "Aparença",
+  "@appearance": {},
+  "applicationSettings": "Aplicació",
+  "@applicationSettings": {},
+  "appLogs": "Logs d'aplicació {date}",
+  "apply": "Aplica",
+  "@apply": {},
+  "archivedPdf": "Arxivat (pdf)",
+  "@archivedPdf": {
+    "description": "Option to chose when downloading a document"
+  },
+  "archiveSerialNumber": "Número de sèrie de l'arxiu",
+  "@archiveSerialNumber": {},
+  "archiveSerialNumberUpdated": "S'ha actualitzat el número de sèrie de l'arxiu.",
+  "@archiveSerialNumberUpdated": {
+    "description": "Message shown when the ASN has been updated."
+  },
+  "areYouSureYouWantToContinue": "Segur que vols continuar?",
+  "areYouSureYouWantToDeleteTheFollowingDocuments": "{count, plural, one{Segur que vols esborrar el següent document?} other{Segur que vols esborrar els següents documents?}}",
+  "@areYouSureYouWantToDeleteTheFollowingDocuments": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "areYouSureYouWantToMarkAllDocumentsAsSeen": "Segur que vols marcar tots els documents com a vistos? Això realitzarà una operació massiva eliminant totes les etiquetes de la safata d'entrada dels documents. Aquesta acció no és reversible! Continuar?",
+  "@areYouSureYouWantToMarkAllDocumentsAsSeen": {},
+  "ascending": "Ascendent",
+  "@ascending": {},
+  "asn": "ASN",
+  "@asn": {},
+  "assignAsn": "Assigna ASN",
+  "@assignAsn": {},
+  "authenticateOnAppStart": "Autenticar al iniciar l'app",
+  "@authenticateOnAppStart": {
+    "description": "Description of the biometric authentication settings tile"
+  },
+  "authenticateToToggleBiometricAuthentication": "{mode, select, enable{Autentifica per habilitar l'autentificació biomètrica} disable{Autentifica per deshabilitar l'autentificació biomètrica} other{}}",
+  "@authenticateToToggleBiometricAuthentication": {
+    "placeholders": {
+      "mode": {}
+    }
+  },
+  "authenticatingDots": "Autenticant...",
+  "@authenticatingDots": {
+    "description": "Message shown when the app is authenticating the user"
+  },
+  "authenticationFailedPleaseTryAgain": "Autentificació fallida, torna a provar.",
+  "@authenticationFailedPleaseTryAgain": {},
+  "auto": "Auto",
+  "@auto": {},
+  "backToLogin": "Torna a inici de sessió",
+  "before": "Abans",
+  "@before": {},
+  "behavior": "Comportament",
+  "@behavior": {
+    "description": "Title of the settings concerning app beahvior"
+  },
+  "biometricAuthentication": "Autenticació Biomètrica",
+  "@biometricAuthentication": {},
+  "biometricAuthenticationFailed": "Autenticació biomètrica ha fallat.",
+  "@biometricAuthenticationFailed": {},
+  "biometricAuthenticationNotSupported": "L’autenticació biomètrica no és compatible en aquest dispositiu.",
+  "@biometricAuthenticationNotSupported": {},
+  "bulkEditCorrespondentAssignMessage": "{count, plural, one{Això assignarà el corresponsal {correspondent} al document seleccionat.} other{Això assignarà el corresponsal {correspondent} als {count} documents seleccionats.}}",
+  "bulkEditCorrespondentRemoveMessage": "{count, plural, one{Això esborrarà el corresponsal del document seleccionat.} other{Això esborrarà el corresponsal dels {count} documents seleccionats.}}",
+  "bulkEditDocumentTypeAssignMessage": "{count, plural, one{Això assignarà el tipus de document {docType} al document seleccionat.} other{Això assignarà el tipus de document {docType} als {count} documents seleccionats.}}",
+  "bulkEditDocumentTypeRemoveMessage": "{count, plural, one{Això esborrarà el tipus de document del document seleccionat.} other{Això esborrarà el tipus de document dels {count} documents seleccionats.}}",
+  "bulkEditStoragePathAssignMessage": "{count, plural, one{Això assignarà la ruta d'emmagatzematge {path} al document seleccionat.} other{Això assignarà la ruta d'emmagatzematge {path} als {count} documents seleccionats.}}",
+  "bulkEditStoragePathRemoveMessage": "{count, plural, one{Això esborrarà la ruta d'emmagatzematge del document selccionat.} other{Això esborrarà la ruta d'emmagatzematge dels {count} documents seleccionats.}}",
+  "bulkEditTagsAddMessage": "{count, plural, one{Això afegira l'etiqueta {tags} al document seleccionat.} other{Això afegira les etiquetes {tags} a {count} documents seleccionats.}}",
+  "@bulkEditTagsAddMessage": {
+    "description": "Message of the confirmation dialog when bulk adding tags."
+  },
+  "bulkEditTagsModifyMessage": "{count, plural, one{Això afegirà les etiquetes {addTags} i esborrarà les etiquetes {removeTags} del document seleccionat.} other{Això afegirà les etiquetes {addTags} i esborrarà les etiquetes {removeTags} dels {count} documents seleccionats.}}",
+  "@bulkEditTagsModifyMessage": {
+    "description": "Message of the confirmation dialog when both adding and removing tags."
+  },
+  "bulkEditTagsRemoveMessage": "{count, plural, one{Això eliminarà l'etiqueta {tags} del document seleccionat.} other{Això eliminarà les etiquetes {tags} dels {count} documents seleccionats.}}",
+  "@bulkEditTagsRemoveMessage": {
+    "description": "Message of the confirmation dialog when bulk removing tags."
+  },
+  "calculatingDots": "Calculant...",
+  "@calculatingDots": {
+    "description": "Text shown when the byte size is still being calculated"
+  },
+  "cancel": "Cancel·la",
+  "@cancel": {},
+  "caseIrrelevant": "No distingeix majúscules-minúscules",
+  "@caseIrrelevant": {},
+  "changelog": "Historial de canvis",
+  "chooseFiletype": "Escull tipus arxiu",
+  "@chooseFiletype": {},
+  "classicColorScheme": "Clàssic",
+  "@classicColorScheme": {},
+  "clearAll": "Neteja tot",
+  "@clearAll": {},
+  "clearCache": "Esborra cache",
+  "@clearCache": {
+    "description": "Title of the clear cache setting"
+  },
+  "clearLogs": "Netejar registres des de {date}",
+  "clientcertificate": "Certificat de client",
+  "@clientcertificate": {},
+  "close": "Tanca",
+  "@close": {},
+  "color": "Color",
+  "@color": {},
+  "colors": "Colors",
+  "@colors": {},
+  "colorSchemeHint": "Tria entre un esquema de colors clàssic inspirat en un verd tradicional de Paperless o utilitzeu l'esquema de colors dinàmic basat en el tema del vostre sistema.",
+  "@colorSchemeHint": {},
+  "colorSchemeNotSupportedWarning": "Temàtica dinàmica només admès per a dispositius amb Android 12 i versions posteriors. La selecció de l'opció \"Dinàmica\" pot no tenir cap efecte en funció de la implementació del vostre sistema operatiu.",
+  "@colorSchemeNotSupportedWarning": {},
+  "configureAdditionalHttpHeaders": "Configura capçaleres HTTP addicionals que s'enviaran amb cada sol·licitud",
+  "configureMutualTLSAuthentication": "Configura Autentificació TLS mútua",
+  "@configureMutualTLSAuthentication": {},
+  "confirm": "Confirma",
+  "confirmAction": "Confirmar acció",
+  "@confirmAction": {
+    "description": "Typically used as a title to confirm a previously selected action"
+  },
+  "confirmDeletion": "Confirma esborrat",
+  "@confirmDeletion": {},
+  "connect": "Connecta",
+  "@connect": {},
+  "connectionSuccessfulylEstablished": "Connexió establerta correctament.",
+  "@connectionSuccessfulylEstablished": {},
+  "connectionTimedOut": "Temps de connexió exhaurit.",
+  "@connectionTimedOut": {},
+  "connectToPaperless": "Connecta a Paperless",
+  "@connectToPaperless": {},
+  "content": "Contingut",
+  "@content": {
+    "description": "Label shown in the tabbar on details page"
+  },
+  "continueAnyway": "Continua igualment",
+  "continueLabel": "Continua",
+  "@continueLabel": {},
+  "convertSinglePageScanToPdf": "Coverteix únics escanejos a PDF abans de pujar",
+  "@convertSinglePageScanToPdf": {
+    "description": "description of the upload scans as pdf setting"
+  },
+  "copyToClipboard": "Copia al porta-retalls",
+  "correspondent": "Corresponsal",
+  "@correspondent": {},
+  "correspondents": "Corresponsals",
+  "@correspondents": {},
+  "couldNotAccessReceivedFile": "No es pot accedir al fitxer rebut. Prova d'obrir l'app abans de compartir.",
+  "@couldNotAccessReceivedFile": {},
+  "couldNotAcknowledgeTasks": "No es poden reconèixer les tasques.",
+  "@couldNotAcknowledgeTasks": {},
+  "couldNotAssignArchiveSerialNumber": "No es pot assignar el número de sèrie de l'arxiu.",
+  "@couldNotAssignArchiveSerialNumber": {},
+  "couldNotBulkEditDocuments": "No s'han pogut editar els documents en bloc. Torna a provar.",
+  "@couldNotBulkEditDocuments": {},
+  "couldNotCreateCorrespondent": "No es pot crear corresponsal, prova de nou.",
+  "@couldNotCreateCorrespondent": {},
+  "couldNotCreateCustomField": "No s'han pogut editar els documents en bloc. Torna a provar.",
+  "couldNotCreateDocument": "No es pot crear document, prova de nou.",
+  "@couldNotCreateDocument": {},
+  "couldNotCreateNote": "No es pot crear nota, prova de nou.",
+  "couldNotCreateSavedView": "No es pot crear vista desada, prova de nou.",
+  "@couldNotCreateSavedView": {},
+  "couldNotCreateStoragePath": "No es pot crear ruta emmagatzematge, prova de nou.",
+  "@couldNotCreateStoragePath": {},
+  "couldNotCreateTag": "No es pot crear etiqueta, prova de nou.",
+  "@couldNotCreateTag": {},
+  "couldNotCreateUser": "No es pot crear usuari, prova de nou.",
+  "couldNotDeleteCorrespondent": "No es pot esborrar corresponsal, torna a provar.",
+  "@couldNotDeleteCorrespondent": {
+    "description": "Message shown in snackbar when a correspondent could not be deleted."
+  },
+  "couldNotDeleteCustomField": "No s'ha pogut suprimir el camp personalitzat. Torna a provar.",
+  "couldNotDeleteDocument": "No es pot esborrar document, prova de nou.",
+  "@couldNotDeleteDocument": {},
+  "couldNotDeleteDocumentType": "No es pot esborrar document, prova de nou.",
+  "@couldNotDeleteDocumentType": {
+    "description": "Message shown when a document type could not be deleted"
+  },
+  "couldNotDeleteNote": "No es pot esborrar nota, prova de nou.",
+  "couldNotDeleteSavedView": "No es pot esborrar vista guardada, prova de nou",
+  "@couldNotDeleteSavedView": {},
+  "couldNotDeleteStoragePath": "No es pot esborrar ruta emmagatzematge, prova de nou.",
+  "@couldNotDeleteStoragePath": {
+    "description": "Message shown when a storage path could not be deleted"
+  },
+  "couldNotDeleteTag": "No es pot esborrar etiqueta, prova de nou.",
+  "@couldNotDeleteTag": {
+    "description": "Message shown when a tag could not be deleted"
+  },
+  "couldNotDeleteUser": "No es pot esborrar usuari, prova de nou.",
+  "couldNotDownloadDocuments": "No es poden descarregar documents, prova de nou.",
+  "couldNotEstablishConnectionToTheServer": "No es pot establir una connexió amb el servidor.",
+  "@couldNotEstablishConnectionToTheServer": {},
+  "couldNotLoadCorrespondents": "No es poden carregar corresponsals.",
+  "@couldNotLoadCorrespondents": {},
+  "couldNotLoadCustomField": "No s'ha pogut carregar el camp personalitzat.",
+  "couldNotLoadDocumentPreview": "No es pot carregar la vista prèvia.",
+  "@couldNotLoadDocumentPreview": {},
+  "couldNotLoadDocuments": "No es poden carregar documents, prova de nou.",
+  "@couldNotLoadDocuments": {},
+  "couldNotLoadDocumentTypes": "No es poden carregar tipus de documents, prova de nou.",
+  "@couldNotLoadDocumentTypes": {},
+  "couldNotLoadLogfileFrom": "No es pot carregar log desde {date}.",
+  "couldNotLoadPermissions": "No es poden carregar permissos.",
+  "couldNotLoadSavedViews": "No es pot carregar vistes guardades.",
+  "@couldNotLoadSavedViews": {},
+  "couldNotLoadServerInformation": "No es pot carregar informació del servidor.",
+  "@couldNotLoadServerInformation": {
+    "description": "Message shown when the server information could not be loaded"
+  },
+  "couldNotLoadSimilarDocuments": "No es poden carregar documents similars.",
+  "@couldNotLoadSimilarDocuments": {},
+  "couldNotLoadStatistics": "No es poden carregar estadístiques del servidor.",
+  "@couldNotLoadStatistics": {
+    "description": "Message shown when the server statistics could not be loaded"
+  },
+  "couldNotLoadStoragePaths": "No es pot carregar ruta d'emmagatzematge.",
+  "@couldNotLoadStoragePaths": {},
+  "couldNotLoadSuggestions": "No es poden carregar suggerències.",
+  "@couldNotLoadSuggestions": {},
+  "couldNotLoadTags": "No es poden carregar etiquetes.",
+  "@couldNotLoadTags": {},
+  "couldNotLoadTasks": "No es poden carregar les tasques.",
+  "@couldNotLoadTasks": {
+    "description": "Message shown when the tasks (e.g. document consumed) could not be loaded"
+  },
+  "couldNotLoadUISettings": "No es pot carregar l'interfície.",
+  "@couldNotLoadUISettings": {
+    "description": "Message shown when the UI settings could not be loaded"
+  },
+  "couldNotLoadUser": "No es pot carregar usuari, prova de nou.",
+  "couldNotLoadUserProfile": "No es pot carregar el perfil d'usuari, torna a provar.",
+  "@couldNotLoadUserProfile": {
+    "description": "Message shown when the user profile could not be loaded from the server."
+  },
+  "couldNotLoadUsers": "No es poden carregar usuaris, prova de nou.",
+  "couldNotOpenFilePermissionDenied": "No es pot obrir arxiu: Accés denegat.",
+  "@couldNotOpenFilePermissionDenied": {},
+  "couldNotReachYourPaperlessServer": "No es pot connectar al saervidor, està funcionant?",
+  "@couldNotReachYourPaperlessServer": {},
+  "couldNotUpdateCorrespondent": "No es pot actualitzar corresponsal, prova de nou.",
+  "@couldNotUpdateCorrespondent": {
+    "description": "Message shown when a correspondent could not be updated"
+  },
+  "couldNotUpdateCustomField": "No es pot eliminar camp personalitzat, torna a provar.",
+  "couldNotUpdateDocument": "No es pot actualitzar el document, prova de nou.",
+  "@couldNotUpdateDocument": {},
+  "couldNotUpdateDocumentType": "No es pot actualitzar tipus de document, prova de nou.",
+  "@couldNotUpdateDocumentType": {
+    "description": "Message shown when a document type could not be updated"
+  },
+  "couldNotUpdateSavedView": "No es poden acualitzar les vistes desades, prova de nou.",
+  "@couldNotUpdateSavedView": {
+    "description": "Message shown when a saved view could not be updated"
+  },
+  "couldNotUpdateStoragePath": "No es pot actualitzar la ruta emmagatzematge, prova de nou.",
+  "couldNotUpdateTag": "No es pot actualitzar etiqueta, prova de nou.",
+  "@couldNotUpdateTag": {
+    "description": "Message shown when a tag could not be updated"
+  },
+  "couldNotUpdateUser": "No es pot actualitzar usuari, torna a provar.",
+  "couldNotUploadDocument": "No es pot carregar document, prova de nou.",
+  "@couldNotUploadDocument": {},
+  "countSelected": "{count} seleccionats",
+  "@countSelected": {
+    "description": "Displayed in the appbar when at least one document is selected.",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "create": "Crea",
+  "@create": {},
+  "createdAt": "Creat el",
+  "@createdAt": {},
+  "createFromCurrentFilter": "Crear desde filtre actual",
+  "@createFromCurrentFilter": {
+    "description": "Tooltip of the \"New saved view\" button"
+  },
+  "createInboxTag": "Crea etiqueta d'entrada",
+  "createsASavedViewBasedOnTheCurrentFilterCriteria": "Crea una nova vista basada en els filtres actuals.",
+  "@createsASavedViewBasedOnTheCurrentFilterCriteria": {},
+  "createViewsToQuicklyFilterYourDocuments": "Crea vistes per filtrar documents de manera ràpida.",
+  "@createViewsToQuicklyFilterYourDocuments": {},
+  "customFieldCreatedSuccessfully": "Camp personalitzat creat.",
+  "@customFieldCreatedSuccessfully": {},
+  "customFieldDataType": "Tipus de camp",
+  "@customFieldDataType": {},
+  "customFieldDeletedSuccessfully": "Camp personalitzat esborrat.",
+  "@customFieldDeletedSuccessfully": {},
+  "customFieldMonetaryDefaultCurrencyHelperText": "Moneda predeterminada (per exemple, USD, EUR, GBP)",
+  "@customFieldMonetaryDefaultCurrencyHelperText": {
+    "description": "Helper text for the default currency field in a custom monetary field"
+  },
+  "customFieldMonetaryDefaultCurrencyHintText": "Consulta el codi de moneda ISO per defecte de la vostra regió (USD, EUR, GBP, ...)",
+  "@customFieldMonetaryDefaultCurrencyHintText": {
+    "description": "Hint text for the default currency field in a custom monetary field"
+  },
+  "customFieldMonetaryDefaultCurrencyLabel": "Moneda per defecte",
+  "@customFieldMonetaryDefaultCurrencyLabel": {
+    "description": "Label for the default currency field in a custom monetary field"
+  },
+  "customFieldName": "Nom del camp",
+  "@customFieldName": {},
+  "customFields": "Camps personalitzats",
+  "@customFields": {},
+  "customFieldSelectAddOption": "Afegir opció",
+  "@customFieldSelectAddOption": {
+    "description": "Label for the button to add a new option to a custom field with select data type"
+  },
+  "customFieldSelectOptionHintText": "Opció {index}",
+  "@customFieldSelectOptionHintText": {
+    "description": "Hint text for the text field to add or edit an option of a custom field with select data type",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "customFieldSelectOptions": "Opcions",
+  "@customFieldSelectOptions": {
+    "description": "Label shown above the options of a custom field with select data type"
+  },
+  "customFieldTypeBoolean": "Booleà",
+  "customFieldTypeDate": "Data",
+  "customFieldTypeDocumentLink": "Link a Document",
+  "customFieldTypeFloat": "Flotant",
+  "customFieldTypeInteger": "Integral",
+  "customFieldTypeMonetary": "Moneda",
+  "customFieldTypeSelect": "Selecciona",
+  "customFieldTypeText": "Text",
+  "customFieldTypeUrl": "URL",
+  "customFieldUpdatedSuccessfully": "Camp personalitzat actualitzat.",
+  "@customFieldUpdatedSuccessfully": {},
+  "dark": "Fosc",
+  "@dark": {},
+  "darkTheme": "Tema fosc",
+  "@darkTheme": {},
+  "dateOutOfRange": "Data ha d'estar entre {firstDate} i {lastDate}.",
+  "@dateOutOfRange": {
+    "description": "Error message shown when the user tries to select a date outside of the allowed range.",
+    "placeholders": {
+      "firstDate": {
+        "type": "DateTime",
+        "format": "yMd"
+      },
+      "lastDate": {
+        "type": "DateTime",
+        "format": "yMd"
+      }
+    }
+  },
+  "days": "{count, plural, one{dia} other{dies}}",
+  "@days": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "defaultDownloadFileType": "Tipus de Fitxer a descarregar per defecte",
+  "@defaultDownloadFileType": {
+    "description": "Label indicating the default filetype to download (one of archived, original and always ask)"
+  },
+  "defaultShareFileType": "Tipus compartició de fitxer per defecte",
+  "@defaultShareFileType": {
+    "description": "Label indicating the default filetype to share (one of archived, original and always ask)"
+  },
+  "delete": "Esborra",
+  "@delete": {},
+  "deleteAllScans": "Esborra tots els escanejos",
+  "@deleteAllScans": {},
+  "deleteCustomFieldWarningText": "Aquest camp personalitzat conté referències a d'altres documents. Esborrant l'etiqueta s'esborraran les referències. Continuar?",
+  "@deleteCustomFieldWarningText": {},
+  "deleteDocument": "Esborra document",
+  "@deleteDocument": {
+    "description": "Used as an action label on each inbox item"
+  },
+  "deleteDocumentTooltip": "Esborra",
+  "@deleteDocumentTooltip": {
+    "description": "Tooltip shown for the delete button on details page"
+  },
+  "deleteLabelWarningText": "Aquesta etiqueta conté referències a altres documents. Si l'elimines totes les altres referències s'esborraran. Continuar?",
+  "@deleteLabelWarningText": {},
+  "deleteView": "Esborra Vista {name}?",
+  "@deleteView": {},
+  "descending": "Descendent",
+  "@descending": {},
+  "detailed": "Detall",
+  "@detailed": {},
+  "developedBy": "Desenvolupat per {name}.",
+  "@developedBy": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "disableAnimations": "Deshabilita animacions",
+  "disableAnimationsDescription": "Desactiva transicions de pàgina i la majoria d'animacions. Solució temporal fins que es pugui utilitzar la configuració d'accessibilitat del sistema.",
+  "disableMatching": "No etiquetar documents automaticament",
+  "@disableMatching": {
+    "description": "One of the options for automatic tagging of documents"
+  },
+  "discard": "Descarta",
+  "discardChanges": "Descartar canvis?",
+  "@discardChanges": {
+    "description": "Title of the alert dialog shown when a user tries to close a view with unsaved changes."
+  },
+  "discardChangesWarning": "Tens canvis sense desar. Si continues es perdran. Vols descartar els canvis?",
+  "@discardChangesWarning": {
+    "description": "Warning message shown when the user tries to close a route without saving the changes."
+  },
+  "discardFile": "Desestimar arxiu?",
+  "discardSharedFileHint": "El fitxer compartit encara no s'ha processat. Descartar el fitxer?",
+  "disconnect": "Desconnectar",
+  "@disconnect": {
+    "description": "Logout button label"
+  },
+  "documentContainsAllOfTheseWords": "Document conté totes aquestes paraules",
+  "@documentContainsAllOfTheseWords": {},
+  "documentContainsAnyOfTheseWords": "Document conté qualsevol d'aquestes paraules",
+  "@documentContainsAnyOfTheseWords": {},
+  "documentContainsAWordSimilarToThisWord": "Document conté una paraula semblant a aquesta",
+  "@documentContainsAWordSimilarToThisWord": {},
+  "documentContainsThisString": "Document conté la cadena",
+  "@documentContainsThisString": {},
+  "documentMatchesThisRegularExpression": "Document coincideix amb aquesta expresió regular",
+  "@documentMatchesThisRegularExpression": {},
+  "documents": "Documents",
+  "@documents": {},
+  "documentsAssigned": "{count, plural, zero{No documents} one{1 document} other{{count} documents}}",
+  "@documentsAssigned": {
+    "description": "Text shown with a correspondent, document type etc. to indicate the number of documents this filter will maximally yield."
+  },
+  "documentsInInbox": "Document safata",
+  "documentsSuccessfullyDeleted": "Documents esborrats correctament.",
+  "@documentsSuccessfullyDeleted": {},
+  "documentSuccessfullyDeleted": "Document esborrat correctament.",
+  "@documentSuccessfullyDeleted": {},
+  "documentSuccessfullyDownloaded": "Document descarregat correctament.",
+  "@documentSuccessfullyDownloaded": {},
+  "documentSuccessfullyUpdated": "Document actualitzat correctament.",
+  "@documentSuccessfullyUpdated": {},
+  "documentSuccessfullyUploadedProcessing": "Document carregat correctament, processant...",
+  "@documentSuccessfullyUploadedProcessing": {},
+  "documentType": "Tipus Document",
+  "@documentType": {},
+  "documentTypes": "Tipus Documents",
+  "@documentTypes": {},
+  "documentUploadUploading": "Carregant...",
+  "donate": "Donar",
+  "@donate": {
+    "description": "Label of the in-app donate button"
+  },
+  "donateCoffee": "Compra'm un café",
+  "@donateCoffee": {
+    "description": "Label displayed in the app drawer"
+  },
+  "donationDialogContent": "Gràcies per considerar donar suport a aquesta aplicació! A causa de les polítiques de pagament de Google i d'Apple, no es pot mostrar cap enllaç a les donacions a l'aplicació. Ni tan sols l'enllaç a la pàgina del repositori del projecte sembla que estigui permès en aquest context. Per tant, potser feu una ullada a la secció 'Donacions' del README del projecte. El vostre suport és molt apreciat i manté viu el desenvolupament d'aquesta aplicació. Gràcies!",
+  "@donationDialogContent": {
+    "description": "Text displayed in the donation dialog"
+  },
+  "done": "Fet",
+  "@done": {},
+  "downloadDocumentTooltip": "Descarrega",
+  "@downloadDocumentTooltip": {
+    "description": "Tooltip shown for the download button on details page"
+  },
+  "doYouReallyWantToDeleteThisView": "Vols esborrar aquesta vista?",
+  "@doYouReallyWantToDeleteThisView": {},
+  "dynamicColorScheme": "Dinàmic",
+  "@dynamicColorScheme": {},
+  "edit": "Edita",
+  "@edit": {},
+  "editCustomField": "Edita camp personalitzat",
+  "@editCustomField": {},
+  "editDocument": "Edita Document",
+  "@editDocument": {},
+  "editDocumentTooltip": "Edita",
+  "@editDocumentTooltip": {
+    "description": "Tooltip shown for the edit button on details page"
+  },
+  "editView": "Editar Vista",
+  "@editView": {
+    "description": "Title of the edit saved view page"
+  },
+  "enabled": "Habilitat",
+  "errorRetrievingServerVersion": "Error en determinar la versió del servidor.",
+  "@errorRetrievingServerVersion": {
+    "description": "Message shown at the bottom of the settings page when the remote server version could not be resolved."
+  },
+  "exact": "Exacte",
+  "@exact": {},
+  "exclude": "Exclou",
+  "export": "Exporta",
+  "@export": {
+    "description": "Label for button that exports scanned images to pdf (before upload)"
+  },
+  "exportScansToPdf": "Exporta escanejos a PDF",
+  "@exportScansToPdf": {
+    "description": "title of the alert dialog when exporting scans to pdf"
+  },
+  "extended": "Ampliat",
+  "@extended": {},
+  "fetchingUserInformation": "Obtenint dades d'usuari...",
+  "@fetchingUserInformation": {
+    "description": "Message shown when the app loads user data from the server"
+  },
+  "fileFormatNotSupported": "Aquest format no és compatible.",
+  "@fileFormatNotSupported": {},
+  "fileName": "Nom d'arxiu",
+  "@fileName": {},
+  "filterDocuments": "Filtra Documents",
+  "@filterDocuments": {
+    "description": "Title of the document filter"
+  },
+  "filterTags": "Filtra etiquetes...",
+  "@filterTags": {},
+  "findTheSourceCodeOn": "Troba el codi font a",
+  "@findTheSourceCodeOn": {
+    "description": "Text before link to Paperless Mobile GitHub"
+  },
+  "freeBytes": "Lliure {byteString}",
+  "@freeBytes": {
+    "description": "Text shown for clear storage settings"
+  },
+  "freedDiskSpace": "Alliberats {bytes} d'espai de disc.",
+  "@freedDiskSpace": {
+    "description": "Message shown after clearing storage"
+  },
+  "fuzzy": "Difús",
+  "@fuzzy": {},
+  "gotIt": "Ho tinc!",
+  "@gotIt": {},
+  "goToLogin": "Anar al login",
+  "@goToLogin": {
+    "description": "Label of the button shown on the login page to skip logging in to existing accounts and navigate user to login page"
+  },
+  "grid": "Graella",
+  "@grid": {},
+  "headerNameAlreadyExists": "Capçalera ja existeix.",
+  "headerNameMustNotBeEmpty": "Nom de capçalera no pot estar buit",
+  "headerValueMustNotBeEmpty": "Valor de capçalera no pot estar buit",
+  "hidePdf": "Oculta PDF",
+  "@hidePdf": {
+    "description": "Tooltip shown on the \"show pdf\" icon button on the document edit page"
+  },
+  "hintYouCanAlsoSpecifyRelativeValues": "Suggeriment: a part de les dates concretes, també es pot especificar un interval de temps relatiu a la data actual.",
+  "@hintYouCanAlsoSpecifyRelativeValues": {
+    "description": "Displayed in the extended date range picker"
+  },
+  "home": "Inici",
+  "@home": {
+    "description": "Label of the \"Home\" route"
+  },
+  "hostCouldNotBeResolved": "No es pot connectar al host. Comprova l'adreça del servidor i la connexió a internet. ",
+  "@hostCouldNotBeResolved": {},
+  "inbox": "Inbox",
+  "@inbox": {},
+  "inboxItemReloadSuggestions": "Re-carrega suggerències",
+  "inboxTag": "Etiqueta d'entrada",
+  "@inboxTag": {},
+  "include": "Inclou",
+  "incorrectOrMissingCertificatePassphrase": "Incorrecte o falta de contrasenya de certificat.",
+  "@incorrectOrMissingCertificatePassphrase": {},
+  "invalidAddress": "Adreça Invàlida.",
+  "@invalidAddress": {},
+  "invalidApiKey": "Clau API invàlida.",
+  "@invalidApiKey": {
+    "description": "Message shown when the provided API key is invalid."
+  },
+  "invalidCertificateFormat": "Format de certificat invàlid, només s'accepta .pfx",
+  "@invalidCertificateFormat": {},
+  "invalidCertificateOrMissingPassphrase": "Certificat invàlid o sense paraula de pas",
+  "@invalidCertificateOrMissingPassphrase": {},
+  "invalidFilenameCharacter": "Caràcter(s) invàlids trobats a nom d'arxiu: {characters}",
+  "@invalidFilenameCharacter": {
+    "description": "For validating filename in export dialogue"
+  },
+  "key": "Clau",
+  "labels": "Etiquetes",
+  "@labels": {},
+  "language": "Idioma",
+  "@language": {},
+  "languageAndVisualAppearance": "Llengua i aspecte visual",
+  "@languageAndVisualAppearance": {},
+  "last": "Últim",
+  "@last": {},
+  "last3Months": "Últims 3 mesos",
+  "@last3Months": {},
+  "last7Days": "Últims 7 dies",
+  "@last7Days": {},
+  "lastMonth": "Mes passat",
+  "@lastMonth": {},
+  "lastNDays": "{count, plural, one{Ahir} other{Últims {count} dies}}",
+  "@lastNDays": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lastNMonths": "{count, plural, one{Últim mes} other{Últims {count} mesos}}",
+  "@lastNMonths": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lastNWeeks": "{count, plural, one{Última setmana} other{Últimes {count} setmanes}}",
+  "@lastNWeeks": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lastNYears": "{count, plural, one{Últim any} other{Últims {count} anys}}",
+  "@lastNYears": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "lastYear": "Any passat",
+  "@lastYear": {},
+  "learnMatchingAutomatically": "Aprenentatge automàtic",
+  "@learnMatchingAutomatically": {},
+  "light": "Clar",
+  "@light": {},
+  "lightTheme": "Tema clar",
+  "@lightTheme": {},
+  "linkedDocuments": "Documents enllaçats",
+  "@linkedDocuments": {},
+  "list": "Llista",
+  "@list": {},
+  "loadFullContent": "Carregar contingut",
+  "@loadFullContent": {},
+  "loadInboxItemSuggestions": "Carregar Suggerències",
+  "@loadInboxItemSuggestions": {},
+  "loadingLogsFrom": "Carregant registres des de {date}...",
+  "@loadingLogsFrom": {},
+  "logfileBottomReached": "Final d'aquest arxiu de registres.",
+  "@logfileBottomReached": {},
+  "loggedInAs": "Logat com a {name}",
+  "@loggedInAs": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "loggingOut": "Sortint...",
+  "@loggingOut": {},
+  "loginPageReachabilityMissingClientCertificateText": "Certificat de client esperat però no trobat. Proporciona un certificat.",
+  "@loginPageReachabilityMissingClientCertificateText": {},
+  "loginPageSignInTitle": "Entrar",
+  "@loginPageSignInTitle": {},
+  "loginRequiredPermissionsHint": "L'ús de Paperless Mobile requereix un conjunt mínim de permisos d'usuari des de paperless-ngx 1.14.0 i posterior. Per tant, assegureu-vos que l'usuari que voleu iniciar sessió té el permís per veure altres usuaris (Usuari → Visualització) i la configuració (UISettings → Visualització). Si no teniu aquests permisos, poseu-vos en contacte amb un administrador del vostre servidor paperless-ngx.",
+  "@loginRequiredPermissionsHint": {
+    "description": "Hint shown on the login page informing the user of the required permissions to use the app."
+  },
+  "logInToExistingAccount": "Entrar en compte existent",
+  "@logInToExistingAccount": {
+    "description": "Title shown on login page if at least one user is already known to the app."
+  },
+  "logout": "Tanca sessió",
+  "@logout": {
+    "description": "Generic Logout label"
+  },
+  "managePermissions": "Gestionar permisos",
+  "@managePermissions": {
+    "description": "Button which leads user to manage permissions page"
+  },
+  "mangeFilesAndStorageSpace": "Gestioneu fitxers i espais d'emmagatzematge",
+  "@mangeFilesAndStorageSpace": {},
+  "markAllAsSeen": "Marca tot com a llegit?",
+  "@markAllAsSeen": {},
+  "markAsSeen": "Marca com a llegit",
+  "@markAsSeen": {},
+  "match": "Coincidència",
+  "@match": {},
+  "matchingAlgorithm": "Algoritme coincident",
+  "@matchingAlgorithm": {},
+  "mediaFilename": "Nom Arxiu",
+  "@mediaFilename": {},
+  "metaData": "Meta Dades",
+  "@metaData": {
+    "description": "Label shown in the tabbar on details page"
+  },
+  "mfaCodeInvalidLengthValidationMessage": "El codi ha de tenir 6 xifres.",
+  "@mfaCodeInvalidLengthValidationMessage": {},
+  "mfaCodeRequired": "Codi MFA requerit",
+  "@mfaCodeRequired": {},
+  "mfaCodeRequiredValidationMessage": "Entra el codi MFA.",
+  "@mfaCodeRequiredValidationMessage": {},
+  "mfaFormFieldHint": "Compte està protegit per doble factor. Introduïu un codi d'autenticació:",
+  "@mfaFormFieldHint": {},
+  "misc": "Divers",
+  "@misc": {},
+  "missingPermissions": "No tens els permisos necessaris per a completar l'acció.",
+  "@missingPermissions": {
+    "description": "Message shown in a snackbar when a user without the reequired permissions performs an action."
+  },
+  "modifiedAt": "Modificat",
+  "@modifiedAt": {},
+  "months": "{count, plural, one{mes} other{mesos}}",
+  "@months": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "name": "Nom",
+  "@name": {},
+  "newDocumentAvailable": "Nou document discponible!",
+  "@newDocumentAvailable": {},
+  "newerVersionAvailable": "Nova versió disponible:",
+  "@newerVersionAvailable": {},
+  "newNote": "Nova nota",
+  "@newNote": {},
+  "newView": "Nova Vista",
+  "@newView": {},
+  "next": "Següent",
+  "@next": {},
+  "nFiltersSet": "{count, plural, one{{count} filtre aplicat} other{{count} filtres aplicats}}",
+  "@nFiltersSet": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "noAppToDisplayPDFFilesFound": "Sense app per mostrar arxius PDF!",
+  "@noAppToDisplayPDFFilesFound": {},
+  "noCorrespondentsSetUp": "No has afegit cap corresponsal.",
+  "@noCorrespondentsSetUp": {},
+  "noCustomFieldsSetUp": "No sembla que tinguis cap camp personalitzat.",
+  "@noCustomFieldsSetUp": {},
+  "noDocumentsFound": "Sense Documents trobats.",
+  "@noDocumentsFound": {
+    "description": "Message shown when no documents were found."
+  },
+  "noDocumentsScannedYet": "Sense documents escanejats.",
+  "@noDocumentsScannedYet": {},
+  "noDocumentTypesSetUp": "No has afegit cap tipus de document.",
+  "@noDocumentTypesSetUp": {},
+  "noInboxTagsSetUpHint": "Etiquetes d'entrada s'assignen automàticament a nous documents. Crea'n una i els documents començaran a apareixer aquí per a revisar.",
+  "@noInboxTagsSetUpHint": {},
+  "noItemsFound": "Elements no trobats!",
+  "@noItemsFound": {},
+  "noLogsFoundOn": "Sense logs trovats per {date}.",
+  "@noLogsFoundOn": {},
+  "noMatchesFound": "Cap coincidència trobada.",
+  "@noMatchesFound": {
+    "description": "Displayed when no documents were found in the document search."
+  },
+  "none": "Cap",
+  "@none": {
+    "description": "One of available enum values of matching algorithm for tags"
+  },
+  "noStoragePathsSetUp": "No has afegit cap ruta d'emmagatzematge.",
+  "@noStoragePathsSetUp": {},
+  "noSuggestionsForThisDocument": "Sense suggerències disponibles.",
+  "noTagsSetUp": "No has afegit cap etiqueta.",
+  "@noTagsSetUp": {},
+  "notAssigned": "No assignat",
+  "@notAssigned": {},
+  "notes": "{count, plural, zero{Notes} one{Nota} other{Notes}}",
+  "notesMarkdownSyntaxSupportHint": "Paperless Mobile pot representar notes mitjançant la sintaxi bàsica de reducció. Prova-ho!",
+  "notificationDownloadComplete": "Descàrrega complerta",
+  "@notificationDownloadComplete": {
+    "description": "Notification title when a download has been completed."
+  },
+  "notificationDownloadingDocument": "Descarregant document",
+  "@notificationDownloadingDocument": {
+    "description": "Notification title shown when a document download is pending"
+  },
+  "noViewsMarkedInSidebar": "No has marcat cap vista perquè es mostri a la barra lateral.",
+  "nUnseen": "{count} no vist",
+  "@nUnseen": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "ok": "Ok",
+  "@ok": {},
+  "oops": "Vaja.",
+  "@oops": {},
+  "openInSystemViewer": "Obrir amb visualitzador del sistema",
+  "@openInSystemViewer": {},
+  "or": "o",
+  "@or": {
+    "description": "Used on the scanner page between both main actions when no scans have been captured."
+  },
+  "orderBy": "Ordena per",
+  "@orderBy": {},
+  "original": "Original",
+  "@original": {
+    "description": "Option to chose when downloading a document"
+  },
+  "originalFilename": "Nom d'arxiu original",
+  "@originalFilename": {},
+  "originalFileSize": "Mida arxiu original",
+  "@originalFileSize": {},
+  "originalMD5Checksum": "Original MD5-Checksum",
+  "@originalMD5Checksum": {},
+  "originalMIMEType": "Original MIME-Type",
+  "@originalMIMEType": {},
+  "overview": "Visió general",
+  "@overview": {
+    "description": "Label shown in the tabbar on details page"
+  },
+  "owner": "Propietari",
+  "@owner": {},
+  "paperlessServerVersion": "Versió servidor Paperless",
+  "@paperlessServerVersion": {},
+  "passphrase": "Contrasenya",
+  "@passphrase": {},
+  "password": "Contrasenya",
+  "@password": {},
+  "passwordMustNotBeEmpty": "Contrasenya no pot ser buida.",
+  "@passwordMustNotBeEmpty": {},
+  "pendingFiles": "Arxius Pendents",
+  "@pendingFiles": {},
+  "permissions": "Permisos",
+  "@permissions": {},
+  "persistingUserInformation": "Informació de l'usuari persistent...",
+  "@persistingUserInformation": {},
+  "pleaseProvideCredentialsOrApiKey": "Si us plau proveeix o un usuari i password o una clau API.",
+  "@pleaseProvideCredentialsOrApiKey": {},
+  "prepareDocument": "Prepara document",
+  "@prepareDocument": {},
+  "preview": "Previsualitza",
+  "@preview": {
+    "description": "Title of the document preview page"
+  },
+  "previewScan": "Previsualitza",
+  "@previewScan": {},
+  "previewTooltip": "Previsualitza",
+  "@previewTooltip": {
+    "description": "Tooltip shown for the preview button on details page"
+  },
+  "print": "Imprimir",
+  "@print": {
+    "description": "Tooltip for print button"
+  },
+  "quickAction": "Acció ràpida",
+  "@quickAction": {},
+  "refresh": "Refresca",
+  "@refresh": {},
+  "regularExpression": "Expressió Regular",
+  "@regularExpression": {},
+  "relative": "Relatiu",
+  "@relative": {},
+  "reload": "Recarrega",
+  "@reload": {},
+  "rememberDecision": "Recorda la selecció",
+  "@rememberDecision": {},
+  "remove": "Esborra",
+  "@remove": {},
+  "removeDocumentFromInbox": "Document esborrat de la safata d'entrada.",
+  "@removeDocumentFromInbox": {},
+  "removeFromSearchHistory": "Elimina de l'historial de cerca?",
+  "@removeFromSearchHistory": {},
+  "removeQueryFromSearchHistory": "Elimina consulta de l'historial de cerca?",
+  "@removeQueryFromSearchHistory": {},
+  "removeUser": "Elimina usuari",
+  "@removeUser": {},
+  "removeUserAndLogOut": "Esborra l'usuari i desloga'l",
+  "@removeUserAndLogOut": {},
+  "report": "REPORT",
+  "@report": {},
+  "reportABug": "Informa error",
+  "@reportABug": {},
+  "requestTimedOut": "Esgotat el temps d'espera de connexió amb el servidor.",
+  "@requestTimedOut": {},
+  "reset": "Restablir",
+  "@reset": {},
+  "resetFilter": "Restablir Filtre",
+  "@resetFilter": {},
+  "resolvingServerVersion": "Determinant versió del servidor...",
+  "@resolvingServerVersion": {
+    "description": "Message shown while the app is loading the remote server version."
+  },
+  "restoringSession": "Restaurant sessió...",
+  "@restoringSession": {
+    "description": "Message shown when the user opens the app and the previous user is tried to be authenticated and logged in"
+  },
+  "results": "Resultats",
+  "@results": {
+    "description": "Label displayed above search results in document search."
+  },
+  "save": "Desa",
+  "@save": {},
+  "saveChanges": "Desa canvis",
+  "@saveChanges": {},
+  "savedViewChangedDialogContent": "Les condicions del filtre de la vista activa han canviat. En restablir el filtre, aquests canvis es perdran. Encara vols continuar?",
+  "@savedViewChangedDialogContent": {
+    "description": "Content of the alert dialog shown when all of the following applies:\r\n* User has saved view selected\r\n* User has performed changes to the current document filter\r\n* User now tries to reset this filter without having saved the changes to the view."
+  },
+  "savedViewSuccessfullyUpdated": "Vista desada actualitzada correctament.",
+  "@savedViewSuccessfullyUpdated": {
+    "description": "Message shown when a saved view was successfully updated."
+  },
+  "saveLogsToFile": "Desar registres a arxiu",
+  "scan": "Escaneja",
+  "@scan": {},
+  "scanADocument": "Escaneja document",
+  "@scanADocument": {},
+  "scanner": "Escàner",
+  "@scanner": {},
+  "scrollToTop": "Torna a dalt",
+  "@scrollToTop": {},
+  "search": "Cerca",
+  "@search": {},
+  "searchCustomFields": "Cerca camps personalitzats",
+  "searchDocuments": "Cerca documents",
+  "@searchDocuments": {},
+  "security": "Seguretat",
+  "@security": {},
+  "select": "Selecciona",
+  "@select": {},
+  "selectDateRange": "Rang de dates",
+  "@selectDateRange": {},
+  "selectFile": "Selecciona Fitxer...",
+  "@selectFile": {},
+  "selectLogLevels": "Nivells de registre",
+  "serverAddress": "Adreça Servidor",
+  "@serverAddress": {},
+  "serverAddressMustIncludeAScheme": "Adreça del servidor ha d'incloure esquema.",
+  "@serverAddressMustIncludeAScheme": {},
+  "serverAddressMustNotBeEmpty": "Adreça del servidor no pot estar buida.",
+  "@serverAddressMustNotBeEmpty": {},
+  "settings": "Opcions",
+  "@settings": {},
+  "setUpYourInbox": "Configura la safata d'entrada",
+  "shareTooltip": "Compartir",
+  "@shareTooltip": {
+    "description": "Tooltip shown for the share button on details page"
+  },
+  "showAll": "Mostra tot",
+  "@showAll": {
+    "description": "Button label shown on a saved view preview to open this view in the documents page"
+  },
+  "showInSidebar": "Mostra a la barra lateral",
+  "@showInSidebar": {},
+  "showOnDashboard": "Mostra al panell",
+  "@showOnDashboard": {},
+  "showPdf": "Mostra PDF",
+  "@showPdf": {
+    "description": "Tooltip shown on the \"show pdf\" button on the document edit page"
+  },
+  "signIn": "Entrar",
+  "@signIn": {},
+  "signInToServer": "Entrar a {serverAddress}",
+  "@signInToServer": {
+    "placeholders": {
+      "serverAddress": {}
+    }
+  },
+  "similarDocuments": "Documents Similars",
+  "@similarDocuments": {
+    "description": "Label shown in the tabbar on details page"
+  },
+  "skipEditingReceivedFiles": "Salta l'edició de fitxers rebuts",
+  "sourceCode": "Codi Font",
+  "startTyping": "Comença a escriure...",
+  "@startTyping": {},
+  "statistics": "Estadí­stiques",
+  "storage": "Emmagatzematge",
+  "@storage": {},
+  "storagePath": "Ruta emmagatzematge",
+  "@storagePath": {},
+  "storagePathDay": "dia",
+  "@storagePathDay": {},
+  "storagePathMonth": "mes",
+  "@storagePathMonth": {},
+  "storagePaths": "Rutes emmagatzematge",
+  "@storagePaths": {},
+  "storagePathYear": "any",
+  "@storagePathYear": {},
+  "suggestions": "Suggerències: ",
+  "@suggestions": {},
+  "suggestionSuccessfullyApplied": "Suggerència aplicada correctament.",
+  "@suggestionSuccessfullyApplied": {},
+  "swipeLeftToMarkADocumentAsSeen": "Suggeriment: llisca el dit cap a l'esquerra per marcar un document com a vist i eliminar totes les etiquetes del document.",
+  "@swipeLeftToMarkADocumentAsSeen": {},
+  "switchAccount": "Alterna",
+  "@switchAccount": {
+    "description": "Label for switch account action"
+  },
+  "switchAccountTitle": "Canvi de compte",
+  "@switchAccountTitle": {
+    "description": "Title of the dialog shown after adding an account, asking the user whether to switch to the newly added account or not."
+  },
+  "switchingAccountsPleaseWait": "Canviant de compte. Espera...",
+  "@switchingAccountsPleaseWait": {
+    "description": "Message shown while switching accounts is in progress."
+  },
+  "switchToNewAccount": "Vols canviar al nou compte? Pots canviar en qualsevol moment.",
+  "@switchToNewAccount": {
+    "description": "Content of the dialog shown after adding an account, asking the user whether to switch to the newly added account or not."
+  },
+  "synchronizeTitleAndFilename": "Sincronitza títol i nom d'arxiu",
+  "@synchronizeTitleAndFilename": {},
+  "system": "Sistema",
+  "@system": {},
+  "systemTheme": "Utilitza tema del sistema",
+  "@systemTheme": {},
+  "tags": "Etiquetes",
+  "@tags": {},
+  "testConnection": "Prova connexió",
+  "@testConnection": {
+    "description": "Button label shown on login page. Allows user to test whether the server is reachable or not."
+  },
+  "testingConnection": "Provant connexió...",
+  "@testingConnection": {
+    "description": "Text shown while the app tries to establish a connection to the specified host."
+  },
+  "theme": "Tema",
+  "@theme": {
+    "description": "Title of the theme mode setting"
+  },
+  "thereAreNoPendingFiles": "Sense arxius pendents.",
+  "thereSeemsToBeNothingHere": "Sembla que no hi ha res...",
+  "@thereSeemsToBeNothingHere": {},
+  "thisActionIsIrreversibleDoYouWishToProceedAnyway": "Acció irreversible. Continuar?",
+  "@thisActionIsIrreversibleDoYouWishToProceedAnyway": {},
+  "thisFieldIsRequired": "Aquest camp és obligatori!",
+  "@thisFieldIsRequired": {
+    "description": "Message shown below the form field when a required field has not been filled out."
+  },
+  "timeUnit": "Unitat de temps",
+  "@timeUnit": {},
+  "title": "Títol",
+  "@title": {},
+  "titleAndContent": "Títol i contingut",
+  "@titleAndContent": {},
+  "today": "Avui",
+  "@today": {},
+  "totalCharacters": "Caràcters Totals",
+  "totalDocuments": "Total de documents",
+  "tryAgain": "Torna a provar",
+  "unauthorizedErrorMessage": "No estàs autoritzat per dur a terme aquesta acció. Poseu-vos en contacte amb el vostre administrador o assegureu-vos que teniu els permisos necessaris.",
+  "undo": "Desfer",
+  "@undo": {},
+  "unsupportedVersionTitle": "Versió d'API no suportada",
+  "unsupportedVersionWarning": "La versió d'API reportada per instancia de paperless-ngx ({apiVersion}) no és suportada oficialment per aquesta versió de l'aplicació. La darrera versió d'API suportada és {latestSupportedApiVersion}.\n\nAixò no succeeix si el servidor executa una versió de paperless-ngx o compatibility s la versió que es remourà a la recent aplicació update.\n\nCom a resultat, algune sopcions no funcionaran correctament i l'app pot fallar.\n\nPer a la millor experiència, actualitza la instància de paperless-ngx per a una versió suportada o instal·la una versió antiga de GitHub o F-Droid.",
+  "upload": "Carrega",
+  "@upload": {},
+  "uploadADocumentFromThisDevice": "Puja document des d'aquest dispositiu",
+  "@uploadADocumentFromThisDevice": {
+    "description": "Button label on scanner page"
+  },
+  "uploadInferValuesHint": "Si especifiques valors per a aquests camps, la instància de Paperless no obtindrà un valor automàticament. Deixa els camps en blanc si vols que el vostre servidor els ompli automàticament.",
+  "@uploadInferValuesHint": {},
+  "uploadScansAsPdf": "Puja escanejos com a PDF",
+  "@uploadScansAsPdf": {
+    "description": "Title of the setting which toggles whether scans are always uploaded as pdf"
+  },
+  "uploadStatusDocumentReceived": "Document rebut",
+  "uploadWithoutPromptingUploadForm": "Pengeu sempre sense demanar el formulari de càrrega quan compartiu fitxers amb l'aplicació.",
+  "userAlreadyExists": "Usuari ja esisteix.",
+  "@userAlreadyExists": {
+    "description": "Error message shown when the user tries to add an already existing account."
+  },
+  "userIsNotAuthenticated": "Usuari no autenticat.",
+  "@userIsNotAuthenticated": {},
+  "username": "Nom usuari",
+  "@username": {},
+  "usernameMustNotBeEmpty": "Nom d'usuari no pot estar buit.",
+  "@usernameMustNotBeEmpty": {},
+  "userNotFound": "Usuari no trobat.",
+  "@userNotFound": {
+    "description": "Message shown when the specified user (e.g. by id) could not be found"
+  },
+  "useTheConfiguredBiometricFactorToAuthenticate": "Utilitza el factor biomètric per autenticar i desbloquejar els documents.",
+  "@useTheConfiguredBiometricFactorToAuthenticate": {},
+  "value": "Valor",
+  "verifyIdentity": "Verifica identitat",
+  "@verifyIdentity": {},
+  "verifyYourIdentity": "Verifica la identitat",
+  "@verifyYourIdentity": {},
+  "version": "Versió {versionCode}",
+  "views": "Vistes",
+  "@views": {},
+  "weeks": "{count, plural, one{setmana} other{setmanes}}",
+  "@weeks": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "welcomeUser": "Benvingut {name}!",
+  "@welcomeUser": {
+    "description": "Top message shown on the home page"
+  },
+  "years": "{count, plural, one{any} other{anys}}",
+  "@years": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "yesterday": "Ahir",
+  "@yesterday": {},
+  "youAreCurrentlyOffline": "Estàs fora de línia. Assegura't d'estar connectat a internet.",
+  "@youAreCurrentlyOffline": {},
+  "youDidNotSaveAnyViewsYet": "Encara no has desat cap visualització, crea'n una i es mostrarà aquí.",
+  "@youDidNotSaveAnyViewsYet": {
+    "description": "Message shown when there are no saved views yet."
+  },
+  "youDoNotHaveUnseenDocuments": "Sense document no vistos.",
+  "@youDoNotHaveUnseenDocuments": {},
+  "youHaveNoViewsOnYourDashboardYet": "No has afegit vistes al tauler encara.",
+  "@youHaveNoViewsOnYourDashboardYet": {},
+  "youreOffline": "Sense connexió.",
+  "@youreOffline": {}
+}

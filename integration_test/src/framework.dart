@@ -1,0 +1,27 @@
+import 'package:flutter/widgets.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:integration_test/integration_test.dart';
+import 'package:paperless_mobile/generated/l10n/app_localizations.dart';
+
+Future<TestingFrameworkVariables> initializeTestingFramework({
+  String languageCode = 'en',
+}) async {
+  final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
+  final translations = await S.delegate.load(
+    Locale.fromSubtags(languageCode: languageCode),
+  );
+  return TestingFrameworkVariables(
+    binding: binding,
+    translations: translations,
+  );
+}
+
+class TestingFrameworkVariables {
+  final IntegrationTestWidgetsFlutterBinding binding;
+  final S translations;
+
+  TestingFrameworkVariables({
+    required this.binding,
+    required this.translations,
+  });
+}

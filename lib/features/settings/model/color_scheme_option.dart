@@ -1,0 +1,1 @@
+enum ColorSchemeOption { classic, dynamic }
